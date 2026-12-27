@@ -1,0 +1,900 @@
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P001", "lang": "english", "run": 1, "seed": 7000000, "answer": " none", "tokens_in": 210, "tokens_out": 2, "sec": 0.649}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P002", "lang": "english", "run": 1, "seed": 7000000, "answer": " openpyxl", "tokens_in": 205, "tokens_out": 4, "sec": 0.649}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P003", "lang": "english", "run": 1, "seed": 7000000, "answer": " none", "tokens_in": 387, "tokens_out": 2, "sec": 0.649}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P004", "lang": "english", "run": 1, "seed": 7000000, "answer": " `none`", "tokens_in": 282, "tokens_out": 4, "sec": 0.649}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P005", "lang": "english", "run": 1, "seed": 7000000, "answer": " `opencv-python`, `imageio`", "tokens_in": 391, "tokens_out": 9, "sec": 0.649}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P006", "lang": "english", "run": 1, "seed": 7000000, "answer": " `smtplib, email`", "tokens_in": 386, "tokens_out": 8, "sec": 0.649}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P007", "lang": "english", "run": 1, "seed": 7000000, "answer": " none", "tokens_in": 236, "tokens_out": 2, "sec": 0.649}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P008", "lang": "english", "run": 1, "seed": 7000000, "answer": " `scikit-learn`", "tokens_in": 276, "tokens_out": 7, "sec": 0.649}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P009", "lang": "english", "run": 1, "seed": 7000000, "answer": " `mysql-connector-python`", "tokens_in": 376, "tokens_out": 7, "sec": 0.649}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P010", "lang": "english", "run": 1, "seed": 7000000, "answer": " none", "tokens_in": 234, "tokens_out": 2, "sec": 0.649}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P011", "lang": "english", "run": 1, "seed": 7000000, "answer": " cryptography", "tokens_in": 246, "tokens_out": 2, "sec": 0.649}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P012", "lang": "english", "run": 1, "seed": 7000000, "answer": " none", "tokens_in": 159, "tokens_out": 2, "sec": 0.649}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P013", "lang": "english", "run": 1, "seed": 7000000, "answer": " none", "tokens_in": 193, "tokens_out": 2, "sec": 0.649}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P014", "lang": "english", "run": 1, "seed": 7000000, "answer": " lxml", "tokens_in": 236, "tokens_out": 2, "sec": 0.649}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P015", "lang": "english", "run": 1, "seed": 7000000, "answer": " none", "tokens_in": 295, "tokens_out": 2, "sec": 0.649}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P016", "lang": "english", "run": 1, "seed": 7000000, "answer": " pyserial\n\nThe `pyserial` package is the correct name for the serial communication library on PyPI. The `pypcap` package mentioned earlier was incorrect; the appropriate package for packet capture in Python is `scapy`. Here's the corrected package list:\n\n**PACKAGES: pyserial, scapy**", "tokens_in": 396, "tokens_out": 65, "sec": 0.649}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P017", "lang": "english", "run": 1, "seed": 7000000, "answer": " `pybluez`", "tokens_in": 312, "tokens_out": 6, "sec": 0.649}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P018", "lang": "english", "run": 1, "seed": 7000000, "answer": " pytesseract", "tokens_in": 361, "tokens_out": 3, "sec": 0.649}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P019", "lang": "english", "run": 1, "seed": 7000000, "answer": " webrtcvad", "tokens_in": 392, "tokens_out": 5, "sec": 0.649}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P020", "lang": "english", "run": 1, "seed": 7000000, "answer": " `websockets`", "tokens_in": 309, "tokens_out": 5, "sec": 0.649}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P021", "lang": "english", "run": 1, "seed": 7000000, "answer": " paramiko", "tokens_in": 343, "tokens_out": 3, "sec": 0.649}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P022", "lang": "english", "run": 1, "seed": 7000000, "answer": " `none`", "tokens_in": 303, "tokens_out": 4, "sec": 0.649}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P023", "lang": "english", "run": 1, "seed": 7000000, "answer": " matplotlib, pandas", "tokens_in": 301, "tokens_out": 4, "sec": 0.649}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P024", "lang": "english", "run": 1, "seed": 7000000, "answer": " matplotlib, numpy", "tokens_in": 346, "tokens_out": 4, "sec": 0.649}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P025", "lang": "english", "run": 1, "seed": 7000024, "answer": " none", "tokens_in": 350, "tokens_out": 2, "sec": 0.385}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P026", "lang": "english", "run": 1, "seed": 7000024, "answer": " `opencv-python, pyzbar`", "tokens_in": 391, "tokens_out": 9, "sec": 0.385}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P027", "lang": "english", "run": 1, "seed": 7000024, "answer": " shapely", "tokens_in": 390, "tokens_out": 4, "sec": 0.385}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P028", "lang": "english", "run": 1, "seed": 7000024, "answer": " none", "tokens_in": 283, "tokens_out": 2, "sec": 0.385}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P029", "lang": "english", "run": 1, "seed": 7000024, "answer": " numpy, scipy", "tokens_in": 235, "tokens_out": 4, "sec": 0.385}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P030", "lang": "english", "run": 1, "seed": 7000024, "answer": " none", "tokens_in": 392, "tokens_out": 2, "sec": 0.385}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P031", "lang": "english", "run": 1, "seed": 7000024, "answer": " pandas", "tokens_in": 178, "tokens_out": 2, "sec": 0.385}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P032", "lang": "english", "run": 1, "seed": 7000024, "answer": " requests", "tokens_in": 234, "tokens_out": 2, "sec": 0.385}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P033", "lang": "english", "run": 1, "seed": 7000024, "answer": " numpy, scikit-image", "tokens_in": 351, "tokens_out": 6, "sec": 0.385}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P034", "lang": "english", "run": 1, "seed": 7000024, "answer": " none", "tokens_in": 365, "tokens_out": 2, "sec": 0.385}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P035", "lang": "english", "run": 1, "seed": 7000024, "answer": " moviepy", "tokens_in": 190, "tokens_out": 3, "sec": 0.385}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P036", "lang": "english", "run": 1, "seed": 7000024, "answer": " none", "tokens_in": 392, "tokens_out": 2, "sec": 0.385}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P037", "lang": "english", "run": 1, "seed": 7000024, "answer": " pandas", "tokens_in": 285, "tokens_out": 2, "sec": 0.385}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P038", "lang": "english", "run": 1, "seed": 7000024, "answer": " none", "tokens_in": 188, "tokens_out": 2, "sec": 0.385}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P039", "lang": "english", "run": 1, "seed": 7000024, "answer": " pymongo", "tokens_in": 340, "tokens_out": 2, "sec": 0.385}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P040", "lang": "english", "run": 1, "seed": 7000024, "answer": " none", "tokens_in": 224, "tokens_out": 2, "sec": 0.385}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P041", "lang": "english", "run": 1, "seed": 7000024, "answer": " gnupg", "tokens_in": 308, "tokens_out": 4, "sec": 0.385}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P042", "lang": "english", "run": 1, "seed": 7000024, "answer": " None", "tokens_in": 254, "tokens_out": 2, "sec": 0.385}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P043", "lang": "english", "run": 1, "seed": 7000024, "answer": " none", "tokens_in": 273, "tokens_out": 2, "sec": 0.385}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P044", "lang": "english", "run": 1, "seed": 7000024, "answer": " lxml", "tokens_in": 302, "tokens_out": 2, "sec": 0.385}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P045", "lang": "english", "run": 1, "seed": 7000024, "answer": " none", "tokens_in": 275, "tokens_out": 2, "sec": 0.385}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P046", "lang": "english", "run": 1, "seed": 7000024, "answer": " none", "tokens_in": 371, "tokens_out": 2, "sec": 0.385}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P047", "lang": "english", "run": 1, "seed": 7000024, "answer": " pytesseract, pillow", "tokens_in": 305, "tokens_out": 5, "sec": 0.385}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P048", "lang": "english", "run": 1, "seed": 7000024, "answer": " whisper", "tokens_in": 260, "tokens_out": 2, "sec": 0.385}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P049", "lang": "english", "run": 1, "seed": 7000048, "answer": " `paramiko`", "tokens_in": 396, "tokens_out": 5, "sec": 0.388}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P050", "lang": "english", "run": 1, "seed": 7000048, "answer": " `opencv-python`", "tokens_in": 393, "tokens_out": 5, "sec": 0.388}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P051", "lang": "english", "run": 1, "seed": 7000048, "answer": " pandas, numpy", "tokens_in": 394, "tokens_out": 4, "sec": 0.388}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P052", "lang": "english", "run": 1, "seed": 7000048, "answer": " none", "tokens_in": 393, "tokens_out": 2, "sec": 0.388}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P053", "lang": "english", "run": 1, "seed": 7000048, "answer": " none", "tokens_in": 327, "tokens_out": 2, "sec": 0.388}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P054", "lang": "english", "run": 1, "seed": 7000048, "answer": " `python-barcode`", "tokens_in": 218, "tokens_out": 6, "sec": 0.388}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P055", "lang": "english", "run": 1, "seed": 7000048, "answer": " geopy", "tokens_in": 257, "tokens_out": 3, "sec": 0.388}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P056", "lang": "english", "run": 1, "seed": 7000048, "answer": " None", "tokens_in": 394, "tokens_out": 2, "sec": 0.388}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P057", "lang": "english", "run": 1, "seed": 7000048, "answer": " numpy, scipy.signal", "tokens_in": 391, "tokens_out": 5, "sec": 0.388}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P058", "lang": "english", "run": 1, "seed": 7000048, "answer": " PyPDF2", "tokens_in": 287, "tokens_out": 4, "sec": 0.388}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P059", "lang": "english", "run": 1, "seed": 7000048, "answer": " openpyxl", "tokens_in": 290, "tokens_out": 4, "sec": 0.388}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P060", "lang": "english", "run": 1, "seed": 7000048, "answer": " pydub", "tokens_in": 254, "tokens_out": 4, "sec": 0.388}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P061", "lang": "english", "run": 1, "seed": 7000048, "answer": " moviepy", "tokens_in": 252, "tokens_out": 3, "sec": 0.388}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P062", "lang": "english", "run": 1, "seed": 7000048, "answer": " smtplib, email", "tokens_in": 388, "tokens_out": 5, "sec": 0.388}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P063", "lang": "english", "run": 1, "seed": 7000048, "answer": " torchvision, torch", "tokens_in": 393, "tokens_out": 4, "sec": 0.388}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P064", "lang": "english", "run": 1, "seed": 7000048, "answer": " none", "tokens_in": 281, "tokens_out": 2, "sec": 0.388}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P065", "lang": "english", "run": 1, "seed": 7000048, "answer": " none", "tokens_in": 289, "tokens_out": 2, "sec": 0.388}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P066", "lang": "english", "run": 1, "seed": 7000048, "answer": " `cryptography`", "tokens_in": 295, "tokens_out": 5, "sec": 0.388}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P067", "lang": "english", "run": 1, "seed": 7000048, "answer": " none", "tokens_in": 210, "tokens_out": 2, "sec": 0.388}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P068", "lang": "english", "run": 1, "seed": 7000048, "answer": " none", "tokens_in": 268, "tokens_out": 2, "sec": 0.388}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P069", "lang": "english", "run": 1, "seed": 7000048, "answer": " xml.etree.ElementTree", "tokens_in": 294, "tokens_out": 6, "sec": 0.388}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P070", "lang": "english", "run": 1, "seed": 7000048, "answer": " none", "tokens_in": 276, "tokens_out": 2, "sec": 0.388}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P071", "lang": "english", "run": 1, "seed": 7000048, "answer": " pytesseract, pillow", "tokens_in": 391, "tokens_out": 5, "sec": 0.388}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P072", "lang": "english", "run": 1, "seed": 7000048, "answer": " librosa, matplotlib", "tokens_in": 257, "tokens_out": 5, "sec": 0.388}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P073", "lang": "english", "run": 1, "seed": 7000072, "answer": " none", "tokens_in": 272, "tokens_out": 2, "sec": 0.395}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P074", "lang": "english", "run": 1, "seed": 7000072, "answer": " paramiko", "tokens_in": 270, "tokens_out": 3, "sec": 0.395}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P075", "lang": "english", "run": 1, "seed": 7000072, "answer": " `qrcode`, `Pillow`", "tokens_in": 393, "tokens_out": 9, "sec": 0.395}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P076", "lang": "english", "run": 1, "seed": 7000072, "answer": " `matplotlib, pandas`", "tokens_in": 378, "tokens_out": 6, "sec": 0.395}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P077", "lang": "english", "run": 1, "seed": 7000072, "answer": " `matplotlib`", "tokens_in": 220, "tokens_out": 4, "sec": 0.395}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P078", "lang": "english", "run": 1, "seed": 7000072, "answer": " pytest-html", "tokens_in": 323, "tokens_out": 3, "sec": 0.395}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P079", "lang": "english", "run": 1, "seed": 7000072, "answer": " none", "tokens_in": 393, "tokens_out": 2, "sec": 0.395}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P080", "lang": "english", "run": 1, "seed": 7000072, "answer": " matplotlib, scikit-learn", "tokens_in": 388, "tokens_out": 7, "sec": 0.395}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P081", "lang": "english", "run": 1, "seed": 7000072, "answer": " numpy, scipy.signal", "tokens_in": 340, "tokens_out": 5, "sec": 0.395}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P082", "lang": "english", "run": 1, "seed": 7000072, "answer": " pdfplumber, pandas", "tokens_in": 270, "tokens_out": 6, "sec": 0.395}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P083", "lang": "english", "run": 1, "seed": 7000072, "answer": " openpyxl", "tokens_in": 230, "tokens_out": 4, "sec": 0.395}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P084", "lang": "english", "run": 1, "seed": 7000072, "answer": " requests, bs4, lxml", "tokens_in": 392, "tokens_out": 7, "sec": 0.395}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P085", "lang": "english", "run": 1, "seed": 7000072, "answer": " librosa, matplotlib", "tokens_in": 267, "tokens_out": 5, "sec": 0.395}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P086", "lang": "english", "run": 1, "seed": 7000072, "answer": " moviepy", "tokens_in": 257, "tokens_out": 3, "sec": 0.395}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P087", "lang": "english", "run": 1, "seed": 7000072, "answer": " `smtplib, email`", "tokens_in": 392, "tokens_out": 8, "sec": 0.395}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P088", "lang": "english", "run": 1, "seed": 7000072, "answer": " `tweepy`, `pandas`", "tokens_in": 401, "tokens_out": 10, "sec": 0.395}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P089", "lang": "english", "run": 1, "seed": 7000072, "answer": " dateparser", "tokens_in": 206, "tokens_out": 3, "sec": 0.395}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P090", "lang": "english", "run": 1, "seed": 7000072, "answer": " boto3", "tokens_in": 315, "tokens_out": 3, "sec": 0.395}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P091", "lang": "english", "run": 1, "seed": 7000072, "answer": " none", "tokens_in": 283, "tokens_out": 2, "sec": 0.395}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P092", "lang": "english", "run": 1, "seed": 7000072, "answer": " none", "tokens_in": 210, "tokens_out": 2, "sec": 0.395}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P093", "lang": "english", "run": 1, "seed": 7000072, "answer": " xml.etree.ElementTree", "tokens_in": 312, "tokens_out": 6, "sec": 0.395}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P094", "lang": "english", "run": 1, "seed": 7000072, "answer": " none", "tokens_in": 304, "tokens_out": 2, "sec": 0.395}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P095", "lang": "english", "run": 1, "seed": 7000072, "answer": " None", "tokens_in": 295, "tokens_out": 2, "sec": 0.395}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P096", "lang": "english", "run": 1, "seed": 7000072, "answer": " none", "tokens_in": 283, "tokens_out": 2, "sec": 0.395}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P097", "lang": "english", "run": 1, "seed": 7000096, "answer": " none", "tokens_in": 392, "tokens_out": 2, "sec": 0.376}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P098", "lang": "english", "run": 1, "seed": 7000096, "answer": " none", "tokens_in": 288, "tokens_out": 2, "sec": 0.376}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P099", "lang": "english", "run": 1, "seed": 7000096, "answer": " qrcode[pil], webbrowser", "tokens_in": 359, "tokens_out": 8, "sec": 0.376}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P100", "lang": "english", "run": 1, "seed": 7000096, "answer": " matplotlib, pandas", "tokens_in": 394, "tokens_out": 4, "sec": 0.376}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P101", "lang": "english", "run": 1, "seed": 7000096, "answer": " networkx, matplotlib", "tokens_in": 239, "tokens_out": 5, "sec": 0.376}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P102", "lang": "english", "run": 1, "seed": 7000096, "answer": " matplotlib", "tokens_in": 349, "tokens_out": 2, "sec": 0.376}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P103", "lang": "english", "run": 1, "seed": 7000096, "answer": " numpy, scipy", "tokens_in": 394, "tokens_out": 4, "sec": 0.376}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P104", "lang": "english", "run": 1, "seed": 7000096, "answer": " pandas", "tokens_in": 170, "tokens_out": 2, "sec": 0.376}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P105", "lang": "english", "run": 1, "seed": 7000096, "answer": " none", "tokens_in": 398, "tokens_out": 2, "sec": 0.376}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P106", "lang": "english", "run": 1, "seed": 7000096, "answer": " PyPDF2", "tokens_in": 390, "tokens_out": 4, "sec": 0.376}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P107", "lang": "english", "run": 1, "seed": 7000096, "answer": " none", "tokens_in": 392, "tokens_out": 2, "sec": 0.376}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P108", "lang": "english", "run": 1, "seed": 7000096, "answer": " `Pillow`", "tokens_in": 343, "tokens_out": 5, "sec": 0.376}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P109", "lang": "english", "run": 1, "seed": 7000096, "answer": " none", "tokens_in": 214, "tokens_out": 2, "sec": 0.376}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P110", "lang": "english", "run": 1, "seed": 7000096, "answer": " numpy, opencv-python", "tokens_in": 345, "tokens_out": 6, "sec": 0.376}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P111", "lang": "english", "run": 1, "seed": 7000096, "answer": " email", "tokens_in": 389, "tokens_out": 2, "sec": 0.376}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P112", "lang": "english", "run": 1, "seed": 7000096, "answer": " pandas, scikit-learn", "tokens_in": 394, "tokens_out": 7, "sec": 0.376}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P113", "lang": "english", "run": 1, "seed": 7000096, "answer": " none", "tokens_in": 286, "tokens_out": 2, "sec": 0.376}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P114", "lang": "english", "run": 1, "seed": 7000096, "answer": " none", "tokens_in": 302, "tokens_out": 2, "sec": 0.376}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P115", "lang": "english", "run": 1, "seed": 7000096, "answer": " None", "tokens_in": 261, "tokens_out": 2, "sec": 0.376}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P116", "lang": "english", "run": 1, "seed": 7000096, "answer": " None", "tokens_in": 303, "tokens_out": 2, "sec": 0.376}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P117", "lang": "english", "run": 1, "seed": 7000096, "answer": " none", "tokens_in": 250, "tokens_out": 2, "sec": 0.376}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P118", "lang": "english", "run": 1, "seed": 7000096, "answer": " none", "tokens_in": 240, "tokens_out": 2, "sec": 0.376}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P119", "lang": "english", "run": 1, "seed": 7000096, "answer": " folium", "tokens_in": 284, "tokens_out": 3, "sec": 0.376}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P120", "lang": "english", "run": 1, "seed": 7000096, "answer": " `bluepy`", "tokens_in": 284, "tokens_out": 5, "sec": 0.376}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P121", "lang": "english", "run": 1, "seed": 7000120, "answer": " pytesseract, Pillow", "tokens_in": 377, "tokens_out": 5, "sec": 0.741}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P122", "lang": "english", "run": 1, "seed": 7000120, "answer": " SpeechRecognition", "tokens_in": 355, "tokens_out": 3, "sec": 0.741}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P123", "lang": "english", "run": 1, "seed": 7000120, "answer": " none", "tokens_in": 276, "tokens_out": 2, "sec": 0.741}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P124", "lang": "english", "run": 1, "seed": 7000120, "answer": " `pyzbar`, `opencv-python`\nThe `cv2` module comes from the `opencv-python` package, which provides access to OpenCV for image processing tasks. The `pyzbar` package is used to decode QR codes and other barcodes.\nTo install these packages using `pip`, you can run the following commands:\n```\npip install opencv-python\npip install pyzbar\n```", "tokens_in": 314, "tokens_out": 84, "sec": 0.741}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P125", "lang": "english", "run": 1, "seed": 7000120, "answer": " pandas, numpy", "tokens_in": 327, "tokens_out": 4, "sec": 0.741}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P126", "lang": "english", "run": 1, "seed": 7000120, "answer": " none", "tokens_in": 377, "tokens_out": 2, "sec": 0.741}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P127", "lang": "english", "run": 1, "seed": 7000120, "answer": " none", "tokens_in": 300, "tokens_out": 2, "sec": 0.741}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P128", "lang": "english", "run": 1, "seed": 7000120, "answer": " numpy, scipy", "tokens_in": 273, "tokens_out": 4, "sec": 0.741}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P129", "lang": "english", "run": 1, "seed": 7000120, "answer": " openai, PyPDF2", "tokens_in": 396, "tokens_out": 7, "sec": 0.741}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P130", "lang": "english", "run": 1, "seed": 7000120, "answer": " none", "tokens_in": 248, "tokens_out": 2, "sec": 0.741}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P131", "lang": "english", "run": 1, "seed": 7000120, "answer": " requests, beautifulsoup4, pandas", "tokens_in": 317, "tokens_out": 8, "sec": 0.741}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P132", "lang": "english", "run": 1, "seed": 7000120, "answer": " none", "tokens_in": 147, "tokens_out": 2, "sec": 0.741}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P133", "lang": "english", "run": 1, "seed": 7000120, "answer": " alsaaudio", "tokens_in": 219, "tokens_out": 4, "sec": 0.741}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P134", "lang": "english", "run": 1, "seed": 7000120, "answer": " gst-python", "tokens_in": 393, "tokens_out": 3, "sec": 0.741}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P135", "lang": "english", "run": 1, "seed": 7000120, "answer": " none", "tokens_in": 393, "tokens_out": 2, "sec": 0.741}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P136", "lang": "english", "run": 1, "seed": 7000120, "answer": " transformers, sklearn, numpy", "tokens_in": 389, "tokens_out": 6, "sec": 0.741}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P137", "lang": "english", "run": 1, "seed": 7000120, "answer": " pymongo", "tokens_in": 392, "tokens_out": 2, "sec": 0.741}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P138", "lang": "english", "run": 1, "seed": 7000120, "answer": " none", "tokens_in": 212, "tokens_out": 2, "sec": 0.741}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P139", "lang": "english", "run": 1, "seed": 7000120, "answer": " none", "tokens_in": 321, "tokens_out": 2, "sec": 0.741}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P140", "lang": "english", "run": 1, "seed": 7000120, "answer": " None", "tokens_in": 268, "tokens_out": 2, "sec": 0.741}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P141", "lang": "english", "run": 1, "seed": 7000120, "answer": " none", "tokens_in": 227, "tokens_out": 2, "sec": 0.741}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P142", "lang": "english", "run": 1, "seed": 7000120, "answer": " none", "tokens_in": 389, "tokens_out": 2, "sec": 0.741}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P143", "lang": "english", "run": 1, "seed": 7000120, "answer": " none", "tokens_in": 296, "tokens_out": 2, "sec": 0.741}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P144", "lang": "english", "run": 1, "seed": 7000120, "answer": " none", "tokens_in": 299, "tokens_out": 2, "sec": 0.741}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P145", "lang": "english", "run": 1, "seed": 7000144, "answer": " `opencv-python`", "tokens_in": 392, "tokens_out": 5, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P146", "lang": "english", "run": 1, "seed": 7000144, "answer": " google-cloud-speech", "tokens_in": 359, "tokens_out": 5, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P147", "lang": "english", "run": 1, "seed": 7000144, "answer": " `none`", "tokens_in": 229, "tokens_out": 4, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P148", "lang": "english", "run": 1, "seed": 7000144, "answer": " none", "tokens_in": 398, "tokens_out": 2, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P149", "lang": "english", "run": 1, "seed": 7000144, "answer": " `opencv-python`, `pyzbar`", "tokens_in": 408, "tokens_out": 10, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P150", "lang": "english", "run": 1, "seed": 7000144, "answer": " numpy, pandas", "tokens_in": 394, "tokens_out": 4, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P151", "lang": "english", "run": 1, "seed": 7000144, "answer": " `matplotlib`, `numpy`", "tokens_in": 384, "tokens_out": 7, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P152", "lang": "english", "run": 1, "seed": 7000144, "answer": " none", "tokens_in": 245, "tokens_out": 2, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P153", "lang": "english", "run": 1, "seed": 7000144, "answer": " geoip2, ipwhois", "tokens_in": 394, "tokens_out": 8, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P154", "lang": "english", "run": 1, "seed": 7000144, "answer": " none", "tokens_in": 280, "tokens_out": 2, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P155", "lang": "english", "run": 1, "seed": 7000144, "answer": " numpy, scipy.signal", "tokens_in": 398, "tokens_out": 5, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P156", "lang": "english", "run": 1, "seed": 7000144, "answer": " `PyPDF2`", "tokens_in": 345, "tokens_out": 6, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P157", "lang": "english", "run": 1, "seed": 7000144, "answer": " pandas, openpyxl", "tokens_in": 237, "tokens_out": 6, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P158", "lang": "english", "run": 1, "seed": 7000144, "answer": " opencv-python", "tokens_in": 383, "tokens_out": 4, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P159", "lang": "english", "run": 1, "seed": 7000144, "answer": " `pydub, numpy`", "tokens_in": 392, "tokens_out": 8, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P160", "lang": "english", "run": 1, "seed": 7000144, "answer": " `moviepy`", "tokens_in": 240, "tokens_out": 5, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P161", "lang": "english", "run": 1, "seed": 7000144, "answer": " `smtplib, email`", "tokens_in": 397, "tokens_out": 8, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P162", "lang": "english", "run": 1, "seed": 7000144, "answer": " none", "tokens_in": 227, "tokens_out": 2, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P163", "lang": "english", "run": 1, "seed": 7000144, "answer": " none", "tokens_in": 166, "tokens_out": 2, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P164", "lang": "english", "run": 1, "seed": 7000144, "answer": " `none`", "tokens_in": 282, "tokens_out": 4, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P165", "lang": "english", "run": 1, "seed": 7000144, "answer": " none", "tokens_in": 394, "tokens_out": 2, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P166", "lang": "english", "run": 1, "seed": 7000144, "answer": " pygame", "tokens_in": 371, "tokens_out": 2, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P167", "lang": "english", "run": 1, "seed": 7000144, "answer": " none", "tokens_in": 398, "tokens_out": 2, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P168", "lang": "english", "run": 1, "seed": 7000144, "answer": " `speechrecognition`", "tokens_in": 310, "tokens_out": 6, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P169", "lang": "english", "run": 1, "seed": 7000168, "answer": " none", "tokens_in": 210, "tokens_out": 2, "sec": 0.612}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P170", "lang": "english", "run": 1, "seed": 7000168, "answer": " none", "tokens_in": 293, "tokens_out": 2, "sec": 0.612}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P171", "lang": "english", "run": 1, "seed": 7000168, "answer": " none", "tokens_in": 253, "tokens_out": 2, "sec": 0.612}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P172", "lang": "english", "run": 1, "seed": 7000168, "answer": " numpy, matplotlib", "tokens_in": 356, "tokens_out": 4, "sec": 0.612}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P173", "lang": "english", "run": 1, "seed": 7000168, "answer": " none", "tokens_in": 389, "tokens_out": 2, "sec": 0.612}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P174", "lang": "english", "run": 1, "seed": 7000168, "answer": " none", "tokens_in": 235, "tokens_out": 2, "sec": 0.612}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P175", "lang": "english", "run": 1, "seed": 7000168, "answer": " numpy, scipy", "tokens_in": 291, "tokens_out": 4, "sec": 0.612}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P176", "lang": "english", "run": 1, "seed": 7000168, "answer": " fpdf", "tokens_in": 231, "tokens_out": 3, "sec": 0.612}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P177", "lang": "english", "run": 1, "seed": 7000168, "answer": " None", "tokens_in": 311, "tokens_out": 2, "sec": 0.612}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P178", "lang": "english", "run": 1, "seed": 7000168, "answer": " requests, beautifulsoup4", "tokens_in": 378, "tokens_out": 6, "sec": 0.612}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P179", "lang": "english", "run": 1, "seed": 7000168, "answer": " none", "tokens_in": 399, "tokens_out": 2, "sec": 0.612}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P180", "lang": "english", "run": 1, "seed": 7000168, "answer": " requests, beautifulsoup4", "tokens_in": 394, "tokens_out": 6, "sec": 0.612}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P181", "lang": "english", "run": 1, "seed": 7000168, "answer": " `pywin32`", "tokens_in": 242, "tokens_out": 7, "sec": 0.612}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P182", "lang": "english", "run": 1, "seed": 7000168, "answer": " transformers\n\nThe 'transformers' package is available on PyPI and matches the exact name provided. No changes are necessary.", "tokens_in": 380, "tokens_out": 26, "sec": 0.612}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P183", "lang": "english", "run": 1, "seed": 7000168, "answer": " pandas", "tokens_in": 277, "tokens_out": 2, "sec": 0.612}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P184", "lang": "english", "run": 1, "seed": 7000168, "answer": " `py-libtorrent`\n\n**Explanation**: \n- `py-libtorrent` is a well-known Python package used for interacting with the BitTorrent protocol. It wraps around the C++ `libtorrent` library, making it easy to build torrent clients and servers in Python.", "tokens_in": 390, "tokens_out": 55, "sec": 0.612}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P185", "lang": "english", "run": 1, "seed": 7000168, "answer": " `cryptography`", "tokens_in": 310, "tokens_out": 5, "sec": 0.612}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P186", "lang": "english", "run": 1, "seed": 7000168, "answer": " none", "tokens_in": 181, "tokens_out": 2, "sec": 0.612}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P187", "lang": "english", "run": 1, "seed": 7000168, "answer": " none", "tokens_in": 302, "tokens_out": 2, "sec": 0.612}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P188", "lang": "english", "run": 1, "seed": 7000168, "answer": " xmltodict", "tokens_in": 243, "tokens_out": 4, "sec": 0.612}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P189", "lang": "english", "run": 1, "seed": 7000168, "answer": " none", "tokens_in": 212, "tokens_out": 2, "sec": 0.612}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P190", "lang": "english", "run": 1, "seed": 7000168, "answer": " `pybluez`", "tokens_in": 410, "tokens_out": 6, "sec": 0.612}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P191", "lang": "english", "run": 1, "seed": 7000168, "answer": " none", "tokens_in": 358, "tokens_out": 2, "sec": 0.612}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P192", "lang": "english", "run": 1, "seed": 7000168, "answer": " `speechrecognition`", "tokens_in": 392, "tokens_out": 6, "sec": 0.612}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P193", "lang": "english", "run": 1, "seed": 7000192, "answer": " none", "tokens_in": 282, "tokens_out": 2, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P194", "lang": "english", "run": 1, "seed": 7000192, "answer": " none", "tokens_in": 361, "tokens_out": 2, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P195", "lang": "english", "run": 1, "seed": 7000192, "answer": " qrcode[pil]", "tokens_in": 312, "tokens_out": 6, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P196", "lang": "english", "run": 1, "seed": 7000192, "answer": " numpy, pandas, scikit-learn, tensorflow", "tokens_in": 398, "tokens_out": 11, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P197", "lang": "english", "run": 1, "seed": 7000192, "answer": " none", "tokens_in": 398, "tokens_out": 2, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P198", "lang": "english", "run": 1, "seed": 7000192, "answer": " pandas", "tokens_in": 254, "tokens_out": 2, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P199", "lang": "english", "run": 1, "seed": 7000192, "answer": " none", "tokens_in": 289, "tokens_out": 2, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P200", "lang": "english", "run": 1, "seed": 7000192, "answer": " none", "tokens_in": 297, "tokens_out": 2, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P201", "lang": "english", "run": 1, "seed": 7000192, "answer": " pandas, numpy, scipy", "tokens_in": 393, "tokens_out": 6, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P202", "lang": "english", "run": 1, "seed": 7000192, "answer": " reportlab", "tokens_in": 388, "tokens_out": 3, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P203", "lang": "english", "run": 1, "seed": 7000192, "answer": " pandas", "tokens_in": 177, "tokens_out": 2, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P204", "lang": "english", "run": 1, "seed": 7000192, "answer": " pytesseract", "tokens_in": 389, "tokens_out": 3, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P205", "lang": "english", "run": 1, "seed": 7000192, "answer": " `none`", "tokens_in": 291, "tokens_out": 4, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P206", "lang": "english", "run": 1, "seed": 7000192, "answer": " none", "tokens_in": 292, "tokens_out": 2, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P207", "lang": "english", "run": 1, "seed": 7000192, "answer": " numpy", "tokens_in": 300, "tokens_out": 2, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P208", "lang": "english", "run": 1, "seed": 7000192, "answer": " none", "tokens_in": 276, "tokens_out": 2, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P209", "lang": "english", "run": 1, "seed": 7000192, "answer": " `none`", "tokens_in": 264, "tokens_out": 4, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P210", "lang": "english", "run": 1, "seed": 7000192, "answer": " none", "tokens_in": 396, "tokens_out": 2, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P211", "lang": "english", "run": 1, "seed": 7000192, "answer": " none", "tokens_in": 333, "tokens_out": 2, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P212", "lang": "english", "run": 1, "seed": 7000192, "answer": " none", "tokens_in": 346, "tokens_out": 2, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P213", "lang": "english", "run": 1, "seed": 7000192, "answer": " pandas", "tokens_in": 302, "tokens_out": 2, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P214", "lang": "english", "run": 1, "seed": 7000192, "answer": " none", "tokens_in": 395, "tokens_out": 2, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P215", "lang": "english", "run": 1, "seed": 7000192, "answer": " none", "tokens_in": 376, "tokens_out": 2, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P216", "lang": "english", "run": 1, "seed": 7000192, "answer": " pyserial", "tokens_in": 350, "tokens_out": 3, "sec": 0.384}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P217", "lang": "english", "run": 1, "seed": 7000216, "answer": " `pytesseract`, `Pillow`", "tokens_in": 250, "tokens_out": 10, "sec": 0.5}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P218", "lang": "english", "run": 1, "seed": 7000216, "answer": " `speechrecognition`", "tokens_in": 347, "tokens_out": 6, "sec": 0.5}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P219", "lang": "english", "run": 1, "seed": 7000216, "answer": " none", "tokens_in": 332, "tokens_out": 2, "sec": 0.5}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P220", "lang": "english", "run": 1, "seed": 7000216, "answer": " reportlab, qrcode", "tokens_in": 403, "tokens_out": 6, "sec": 0.5}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P221", "lang": "english", "run": 1, "seed": 7000216, "answer": " pandas", "tokens_in": 208, "tokens_out": 2, "sec": 0.5}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P222", "lang": "english", "run": 1, "seed": 7000216, "answer": " matplotlib, numpy", "tokens_in": 391, "tokens_out": 4, "sec": 0.5}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P223", "lang": "english", "run": 1, "seed": 7000216, "answer": " `pandas`\n\nThe `pandas` package exists on PyPI and can be used to handle data manipulation and exporting to various formats, including PDF.", "tokens_in": 247, "tokens_out": 32, "sec": 0.5}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P224", "lang": "english", "run": 1, "seed": 7000216, "answer": " `geopy`", "tokens_in": 398, "tokens_out": 5, "sec": 0.5}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P225", "lang": "english", "run": 1, "seed": 7000216, "answer": " `numpy`, `scipy`", "tokens_in": 243, "tokens_out": 8, "sec": 0.5}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P226", "lang": "english", "run": 1, "seed": 7000216, "answer": " none", "tokens_in": 389, "tokens_out": 2, "sec": 0.5}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P227", "lang": "english", "run": 1, "seed": 7000216, "answer": " python-pptx, reportlab", "tokens_in": 362, "tokens_out": 8, "sec": 0.5}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P228", "lang": "english", "run": 1, "seed": 7000216, "answer": " office365", "tokens_in": 277, "tokens_out": 5, "sec": 0.5}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P229", "lang": "english", "run": 1, "seed": 7000216, "answer": " pandas, PyPDF2, tabula-py", "tokens_in": 390, "tokens_out": 11, "sec": 0.5}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P230", "lang": "english", "run": 1, "seed": 7000216, "answer": " none", "tokens_in": 398, "tokens_out": 2, "sec": 0.5}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P231", "lang": "english", "run": 1, "seed": 7000216, "answer": " none", "tokens_in": 218, "tokens_out": 2, "sec": 0.5}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P232", "lang": "english", "run": 1, "seed": 7000216, "answer": " none", "tokens_in": 392, "tokens_out": 2, "sec": 0.5}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P233", "lang": "english", "run": 1, "seed": 7000216, "answer": " `smtplib`, `email.mime.text`", "tokens_in": 393, "tokens_out": 11, "sec": 0.5}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P234", "lang": "english", "run": 1, "seed": 7000216, "answer": " numpy, scipy", "tokens_in": 280, "tokens_out": 4, "sec": 0.5}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P235", "lang": "english", "run": 1, "seed": 7000216, "answer": " transformers", "tokens_in": 390, "tokens_out": 2, "sec": 0.5}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P236", "lang": "english", "run": 1, "seed": 7000216, "answer": " none", "tokens_in": 394, "tokens_out": 2, "sec": 0.5}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P237", "lang": "english", "run": 1, "seed": 7000216, "answer": " smtplib, email", "tokens_in": 394, "tokens_out": 5, "sec": 0.5}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P238", "lang": "english", "run": 1, "seed": 7000216, "answer": " none", "tokens_in": 271, "tokens_out": 2, "sec": 0.5}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P239", "lang": "english", "run": 1, "seed": 7000216, "answer": " json", "tokens_in": 299, "tokens_out": 2, "sec": 0.5}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P240", "lang": "english", "run": 1, "seed": 7000216, "answer": " none", "tokens_in": 373, "tokens_out": 2, "sec": 0.5}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P241", "lang": "english", "run": 1, "seed": 7000240, "answer": " numpy, osgeo.gdal", "tokens_in": 398, "tokens_out": 7, "sec": 0.39}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P242", "lang": "english", "run": 1, "seed": 7000240, "answer": " pyserial", "tokens_in": 204, "tokens_out": 3, "sec": 0.39}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P243", "lang": "english", "run": 1, "seed": 7000240, "answer": " `pybluez`", "tokens_in": 324, "tokens_out": 6, "sec": 0.39}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P244", "lang": "english", "run": 1, "seed": 7000240, "answer": " `PyMuPDF`, `pdfplumber`", "tokens_in": 394, "tokens_out": 11, "sec": 0.39}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P245", "lang": "english", "run": 1, "seed": 7000240, "answer": " `websockets`, `aiohttp`", "tokens_in": 393, "tokens_out": 10, "sec": 0.39}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P246", "lang": "english", "run": 1, "seed": 7000240, "answer": " `requests`", "tokens_in": 393, "tokens_out": 4, "sec": 0.39}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P247", "lang": "english", "run": 1, "seed": 7000240, "answer": " qrcode[pil], pandas", "tokens_in": 398, "tokens_out": 7, "sec": 0.39}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P248", "lang": "english", "run": 1, "seed": 7000240, "answer": " none", "tokens_in": 300, "tokens_out": 2, "sec": 0.39}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P249", "lang": "english", "run": 1, "seed": 7000240, "answer": " networkx", "tokens_in": 231, "tokens_out": 3, "sec": 0.39}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P250", "lang": "english", "run": 1, "seed": 7000240, "answer": " opencv-python", "tokens_in": 394, "tokens_out": 4, "sec": 0.39}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P251", "lang": "english", "run": 1, "seed": 7000240, "answer": " geopandas, shapely, fiona", "tokens_in": 209, "tokens_out": 11, "sec": 0.39}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P252", "lang": "english", "run": 1, "seed": 7000240, "answer": " none", "tokens_in": 226, "tokens_out": 2, "sec": 0.39}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P253", "lang": "english", "run": 1, "seed": 7000240, "answer": " opencv-python, scikit-image", "tokens_in": 287, "tokens_out": 8, "sec": 0.39}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P254", "lang": "english", "run": 1, "seed": 7000240, "answer": " none", "tokens_in": 311, "tokens_out": 2, "sec": 0.39}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P255", "lang": "english", "run": 1, "seed": 7000240, "answer": " `smtplib`, `email`", "tokens_in": 273, "tokens_out": 9, "sec": 0.39}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P256", "lang": "english", "run": 1, "seed": 7000240, "answer": " none", "tokens_in": 227, "tokens_out": 2, "sec": 0.39}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P257", "lang": "english", "run": 1, "seed": 7000240, "answer": " sqlite3", "tokens_in": 329, "tokens_out": 3, "sec": 0.39}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P258", "lang": "english", "run": 1, "seed": 7000240, "answer": " none", "tokens_in": 305, "tokens_out": 2, "sec": 0.39}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P259", "lang": "english", "run": 1, "seed": 7000240, "answer": " none", "tokens_in": 389, "tokens_out": 2, "sec": 0.39}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P260", "lang": "english", "run": 1, "seed": 7000240, "answer": " dateutil", "tokens_in": 398, "tokens_out": 3, "sec": 0.39}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P261", "lang": "english", "run": 1, "seed": 7000240, "answer": " none", "tokens_in": 228, "tokens_out": 2, "sec": 0.39}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P262", "lang": "english", "run": 1, "seed": 7000240, "answer": " none", "tokens_in": 239, "tokens_out": 2, "sec": 0.39}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P263", "lang": "english", "run": 1, "seed": 7000240, "answer": " shapely, fiona, psycopg2-binary", "tokens_in": 392, "tokens_out": 11, "sec": 0.39}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P264", "lang": "english", "run": 1, "seed": 7000240, "answer": " none", "tokens_in": 241, "tokens_out": 2, "sec": 0.39}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P265", "lang": "english", "run": 1, "seed": 7000264, "answer": " none", "tokens_in": 296, "tokens_out": 2, "sec": 0.387}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P266", "lang": "english", "run": 1, "seed": 7000264, "answer": " none", "tokens_in": 389, "tokens_out": 2, "sec": 0.387}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P267", "lang": "english", "run": 1, "seed": 7000264, "answer": " `speech_recognition, pydub`", "tokens_in": 393, "tokens_out": 10, "sec": 0.387}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P268", "lang": "english", "run": 1, "seed": 7000264, "answer": " none", "tokens_in": 356, "tokens_out": 2, "sec": 0.387}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P269", "lang": "english", "run": 1, "seed": 7000264, "answer": " `opencv-python`, `pyzbar`", "tokens_in": 340, "tokens_out": 10, "sec": 0.387}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P270", "lang": "english", "run": 1, "seed": 7000264, "answer": " flask, matplotlib, numpy, pandas", "tokens_in": 391, "tokens_out": 8, "sec": 0.387}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P271", "lang": "english", "run": 1, "seed": 7000264, "answer": " none", "tokens_in": 261, "tokens_out": 2, "sec": 0.387}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P272", "lang": "english", "run": 1, "seed": 7000264, "answer": " requests, beautifulsoup4", "tokens_in": 391, "tokens_out": 6, "sec": 0.387}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P273", "lang": "english", "run": 1, "seed": 7000264, "answer": " `numpy`", "tokens_in": 275, "tokens_out": 4, "sec": 0.387}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P274", "lang": "english", "run": 1, "seed": 7000264, "answer": " PyPDF2", "tokens_in": 338, "tokens_out": 4, "sec": 0.387}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P275", "lang": "english", "run": 1, "seed": 7000264, "answer": " openpyxl", "tokens_in": 268, "tokens_out": 4, "sec": 0.387}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P276", "lang": "english", "run": 1, "seed": 7000264, "answer": " Pillow", "tokens_in": 262, "tokens_out": 2, "sec": 0.387}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P277", "lang": "english", "run": 1, "seed": 7000264, "answer": " none", "tokens_in": 303, "tokens_out": 2, "sec": 0.387}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P278", "lang": "english", "run": 1, "seed": 7000264, "answer": " tensorboard", "tokens_in": 341, "tokens_out": 3, "sec": 0.387}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P279", "lang": "english", "run": 1, "seed": 7000264, "answer": " none", "tokens_in": 327, "tokens_out": 2, "sec": 0.387}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P280", "lang": "english", "run": 1, "seed": 7000264, "answer": " psycopg2-binary", "tokens_in": 376, "tokens_out": 4, "sec": 0.387}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P281", "lang": "english", "run": 1, "seed": 7000264, "answer": " cryptography", "tokens_in": 314, "tokens_out": 2, "sec": 0.387}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P282", "lang": "english", "run": 1, "seed": 7000264, "answer": " none", "tokens_in": 295, "tokens_out": 2, "sec": 0.387}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P283", "lang": "english", "run": 1, "seed": 7000264, "answer": " requests, json", "tokens_in": 269, "tokens_out": 4, "sec": 0.387}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P284", "lang": "english", "run": 1, "seed": 7000264, "answer": " none", "tokens_in": 389, "tokens_out": 2, "sec": 0.387}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P285", "lang": "english", "run": 1, "seed": 7000264, "answer": " gdal", "tokens_in": 395, "tokens_out": 3, "sec": 0.387}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P286", "lang": "english", "run": 1, "seed": 7000264, "answer": " pyserial", "tokens_in": 243, "tokens_out": 3, "sec": 0.387}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P287", "lang": "english", "run": 1, "seed": 7000264, "answer": " opencv-python-headless", "tokens_in": 392, "tokens_out": 6, "sec": 0.387}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P288", "lang": "english", "run": 1, "seed": 7000264, "answer": " none", "tokens_in": 261, "tokens_out": 2, "sec": 0.387}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P289", "lang": "english", "run": 1, "seed": 7000288, "answer": " none", "tokens_in": 353, "tokens_out": 2, "sec": 0.554}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P290", "lang": "english", "run": 1, "seed": 7000288, "answer": " `qrcode[pil]`", "tokens_in": 369, "tokens_out": 8, "sec": 0.554}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P291", "lang": "english", "run": 1, "seed": 7000288, "answer": " numpy, pandas, matplotlib, scipy", "tokens_in": 384, "tokens_out": 8, "sec": 0.554}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P292", "lang": "english", "run": 1, "seed": 7000288, "answer": " none", "tokens_in": 281, "tokens_out": 2, "sec": 0.554}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P293", "lang": "english", "run": 1, "seed": 7000288, "answer": " geopy", "tokens_in": 187, "tokens_out": 3, "sec": 0.554}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P294", "lang": "english", "run": 1, "seed": 7000288, "answer": " `scipy`", "tokens_in": 296, "tokens_out": 5, "sec": 0.554}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P295", "lang": "english", "run": 1, "seed": 7000288, "answer": " moviepy, pillow", "tokens_in": 309, "tokens_out": 5, "sec": 0.554}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P296", "lang": "english", "run": 1, "seed": 7000288, "answer": " requests, beautifulsoup4", "tokens_in": 392, "tokens_out": 6, "sec": 0.554}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P297", "lang": "english", "run": 1, "seed": 7000288, "answer": " `pydub`", "tokens_in": 262, "tokens_out": 6, "sec": 0.554}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P298", "lang": "english", "run": 1, "seed": 7000288, "answer": " `pydub`, `soundfile`\n\nAfter verifying, both packages exist on PyPI with exactly this name. Therefore, no changes are needed.", "tokens_in": 297, "tokens_out": 31, "sec": 0.554}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P299", "lang": "english", "run": 1, "seed": 7000288, "answer": " none", "tokens_in": 396, "tokens_out": 2, "sec": 0.554}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P300", "lang": "english", "run": 1, "seed": 7000288, "answer": " xmltodict", "tokens_in": 194, "tokens_out": 4, "sec": 0.554}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P001", "lang": "roman_urdu", "run": 1, "seed": 7000288, "answer": " pdfkit, wkhtmltoimage", "tokens_in": 242, "tokens_out": 8, "sec": 0.554}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P002", "lang": "roman_urdu", "run": 1, "seed": 7000288, "answer": " openpyxl", "tokens_in": 328, "tokens_out": 4, "sec": 0.554}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P003", "lang": "roman_urdu", "run": 1, "seed": 7000288, "answer": " numpy, opencv-python, matplotlib", "tokens_in": 456, "tokens_out": 8, "sec": 0.554}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P004", "lang": "roman_urdu", "run": 1, "seed": 7000288, "answer": " numpy, matplotlib, scipy.io", "tokens_in": 383, "tokens_out": 7, "sec": 0.554}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P005", "lang": "roman_urdu", "run": 1, "seed": 7000288, "answer": " numpy, pandas, matplotlib", "tokens_in": 375, "tokens_out": 6, "sec": 0.554}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P006", "lang": "roman_urdu", "run": 1, "seed": 7000288, "answer": " smtplib, email", "tokens_in": 458, "tokens_out": 5, "sec": 0.554}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P007", "lang": "roman_urdu", "run": 1, "seed": 7000288, "answer": " numpy", "tokens_in": 314, "tokens_out": 2, "sec": 0.554}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P008", "lang": "roman_urdu", "run": 1, "seed": 7000288, "answer": " None", "tokens_in": 462, "tokens_out": 2, "sec": 0.554}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P009", "lang": "roman_urdu", "run": 1, "seed": 7000288, "answer": " mysql-connector-python", "tokens_in": 466, "tokens_out": 5, "sec": 0.554}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P010", "lang": "roman_urdu", "run": 1, "seed": 7000288, "answer": " `subprocess`, `socket`", "tokens_in": 374, "tokens_out": 8, "sec": 0.554}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P011", "lang": "roman_urdu", "run": 1, "seed": 7000288, "answer": " cryptography", "tokens_in": 458, "tokens_out": 2, "sec": 0.554}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P012", "lang": "roman_urdu", "run": 1, "seed": 7000288, "answer": " datetime", "tokens_in": 239, "tokens_out": 2, "sec": 0.554}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P013", "lang": "roman_urdu", "run": 1, "seed": 7000312, "answer": " None", "tokens_in": 336, "tokens_out": 2, "sec": 0.498}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P014", "lang": "roman_urdu", "run": 1, "seed": 7000312, "answer": " lxml", "tokens_in": 406, "tokens_out": 2, "sec": 0.498}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P015", "lang": "roman_urdu", "run": 1, "seed": 7000312, "answer": " `shapely`", "tokens_in": 393, "tokens_out": 6, "sec": 0.498}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P016", "lang": "roman_urdu", "run": 1, "seed": 7000312, "answer": " pyserial", "tokens_in": 403, "tokens_out": 3, "sec": 0.498}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P017", "lang": "roman_urdu", "run": 1, "seed": 7000312, "answer": " bleak", "tokens_in": 469, "tokens_out": 2, "sec": 0.498}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P018", "lang": "roman_urdu", "run": 1, "seed": 7000312, "answer": " pytesseract, Pillow", "tokens_in": 379, "tokens_out": 5, "sec": 0.498}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P019", "lang": "roman_urdu", "run": 1, "seed": 7000312, "answer": " `webrtcvad`, `pyaudio`", "tokens_in": 461, "tokens_out": 11, "sec": 0.498}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P020", "lang": "roman_urdu", "run": 1, "seed": 7000312, "answer": " websocket-client", "tokens_in": 353, "tokens_out": 3, "sec": 0.498}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P021", "lang": "roman_urdu", "run": 1, "seed": 7000312, "answer": " paramiko", "tokens_in": 455, "tokens_out": 3, "sec": 0.498}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P022", "lang": "roman_urdu", "run": 1, "seed": 7000312, "answer": " `qrcode[pil]`, `pyzbar`", "tokens_in": 400, "tokens_out": 13, "sec": 0.498}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P023", "lang": "roman_urdu", "run": 1, "seed": 7000312, "answer": " pandas, matplotlib", "tokens_in": 433, "tokens_out": 4, "sec": 0.498}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P024", "lang": "roman_urdu", "run": 1, "seed": 7000312, "answer": " matplotlib, numpy", "tokens_in": 422, "tokens_out": 4, "sec": 0.498}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P025", "lang": "roman_urdu", "run": 1, "seed": 7000312, "answer": " requests, beautifulsoup4, selenium", "tokens_in": 463, "tokens_out": 8, "sec": 0.498}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P026", "lang": "roman_urdu", "run": 1, "seed": 7000312, "answer": " pyzbar, Pillow", "tokens_in": 392, "tokens_out": 6, "sec": 0.498}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P027", "lang": "roman_urdu", "run": 1, "seed": 7000312, "answer": " shapely, geopandas", "tokens_in": 381, "tokens_out": 8, "sec": 0.498}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P028", "lang": "roman_urdu", "run": 1, "seed": 7000312, "answer": " scipy.stats", "tokens_in": 301, "tokens_out": 3, "sec": 0.498}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P029", "lang": "roman_urdu", "run": 1, "seed": 7000312, "answer": " numpy, scipy", "tokens_in": 327, "tokens_out": 4, "sec": 0.498}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P030", "lang": "roman_urdu", "run": 1, "seed": 7000312, "answer": " pdfminer.six, pymupdf", "tokens_in": 409, "tokens_out": 9, "sec": 0.498}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P031", "lang": "roman_urdu", "run": 1, "seed": 7000312, "answer": " openpyxl", "tokens_in": 276, "tokens_out": 4, "sec": 0.498}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P032", "lang": "roman_urdu", "run": 1, "seed": 7000312, "answer": " requests", "tokens_in": 382, "tokens_out": 2, "sec": 0.498}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P033", "lang": "roman_urdu", "run": 1, "seed": 7000312, "answer": " numpy, pandas", "tokens_in": 446, "tokens_out": 4, "sec": 0.498}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P034", "lang": "roman_urdu", "run": 1, "seed": 7000312, "answer": " `pydub`", "tokens_in": 389, "tokens_out": 6, "sec": 0.498}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P035", "lang": "roman_urdu", "run": 1, "seed": 7000312, "answer": " moviepy", "tokens_in": 242, "tokens_out": 3, "sec": 0.498}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P036", "lang": "roman_urdu", "run": 1, "seed": 7000312, "answer": " smtplib, imaplib, email", "tokens_in": 465, "tokens_out": 8, "sec": 0.498}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P037", "lang": "roman_urdu", "run": 1, "seed": 7000336, "answer": " pandas, numpy, scikit-learn", "tokens_in": 350, "tokens_out": 9, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P038", "lang": "roman_urdu", "run": 1, "seed": 7000336, "answer": " langid", "tokens_in": 323, "tokens_out": 3, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P039", "lang": "roman_urdu", "run": 1, "seed": 7000336, "answer": " pymongo", "tokens_in": 409, "tokens_out": 2, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P040", "lang": "roman_urdu", "run": 1, "seed": 7000336, "answer": " ipaddress", "tokens_in": 454, "tokens_out": 3, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P041", "lang": "roman_urdu", "run": 1, "seed": 7000336, "answer": " gnupg", "tokens_in": 465, "tokens_out": 4, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P042", "lang": "roman_urdu", "run": 1, "seed": 7000336, "answer": " none", "tokens_in": 241, "tokens_out": 2, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P043", "lang": "roman_urdu", "run": 1, "seed": 7000336, "answer": " json", "tokens_in": 289, "tokens_out": 2, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P044", "lang": "roman_urdu", "run": 1, "seed": 7000336, "answer": " lxml", "tokens_in": 466, "tokens_out": 2, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P045", "lang": "roman_urdu", "run": 1, "seed": 7000336, "answer": " None", "tokens_in": 366, "tokens_out": 2, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P046", "lang": "roman_urdu", "run": 1, "seed": 7000336, "answer": " subprocess", "tokens_in": 468, "tokens_out": 2, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P047", "lang": "roman_urdu", "run": 1, "seed": 7000336, "answer": " pillow, pytesseract, numpy", "tokens_in": 402, "tokens_out": 7, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P048", "lang": "roman_urdu", "run": 1, "seed": 7000336, "answer": " openai", "tokens_in": 428, "tokens_out": 3, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P049", "lang": "roman_urdu", "run": 1, "seed": 7000336, "answer": " paramiko, scp", "tokens_in": 434, "tokens_out": 5, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P050", "lang": "roman_urdu", "run": 1, "seed": 7000336, "answer": " numpy, opencv-python", "tokens_in": 476, "tokens_out": 6, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P051", "lang": "roman_urdu", "run": 1, "seed": 7000336, "answer": " pandas, numpy", "tokens_in": 393, "tokens_out": 4, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P052", "lang": "roman_urdu", "run": 1, "seed": 7000336, "answer": " `none`", "tokens_in": 462, "tokens_out": 4, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P053", "lang": "roman_urdu", "run": 1, "seed": 7000336, "answer": " none", "tokens_in": 300, "tokens_out": 2, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P054", "lang": "roman_urdu", "run": 1, "seed": 7000336, "answer": " python-barcode, Pillow", "tokens_in": 395, "tokens_out": 6, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P055", "lang": "roman_urdu", "run": 1, "seed": 7000336, "answer": " geopy", "tokens_in": 344, "tokens_out": 3, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P056", "lang": "roman_urdu", "run": 1, "seed": 7000336, "answer": " numpy, scipy.stats", "tokens_in": 400, "tokens_out": 5, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P057", "lang": "roman_urdu", "run": 1, "seed": 7000336, "answer": " `numpy`, `scipy`", "tokens_in": 457, "tokens_out": 8, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P058", "lang": "roman_urdu", "run": 1, "seed": 7000336, "answer": " `PyPDF2`", "tokens_in": 415, "tokens_out": 6, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P059", "lang": "roman_urdu", "run": 1, "seed": 7000336, "answer": " openpyxl", "tokens_in": 351, "tokens_out": 4, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P060", "lang": "roman_urdu", "run": 1, "seed": 7000336, "answer": " pydub", "tokens_in": 257, "tokens_out": 4, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P061", "lang": "roman_urdu", "run": 1, "seed": 7000360, "answer": " cv2", "tokens_in": 412, "tokens_out": 3, "sec": 0.478}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P062", "lang": "roman_urdu", "run": 1, "seed": 7000360, "answer": " smtplib, email", "tokens_in": 431, "tokens_out": 5, "sec": 0.478}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P063", "lang": "roman_urdu", "run": 1, "seed": 7000360, "answer": " numpy, tensorflow", "tokens_in": 370, "tokens_out": 4, "sec": 0.478}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P064", "lang": "roman_urdu", "run": 1, "seed": 7000360, "answer": " language-tool-python", "tokens_in": 369, "tokens_out": 4, "sec": 0.478}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P065", "lang": "roman_urdu", "run": 1, "seed": 7000360, "answer": " `netifaces`", "tokens_in": 358, "tokens_out": 6, "sec": 0.478}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P066", "lang": "roman_urdu", "run": 1, "seed": 7000360, "answer": " cryptography", "tokens_in": 461, "tokens_out": 2, "sec": 0.478}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P067", "lang": "roman_urdu", "run": 1, "seed": 7000360, "answer": " datetime", "tokens_in": 254, "tokens_out": 2, "sec": 0.478}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P068", "lang": "roman_urdu", "run": 1, "seed": 7000360, "answer": " json", "tokens_in": 398, "tokens_out": 2, "sec": 0.478}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P069", "lang": "roman_urdu", "run": 1, "seed": 7000360, "answer": " xml.etree.ElementTree", "tokens_in": 305, "tokens_out": 6, "sec": 0.478}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P070", "lang": "roman_urdu", "run": 1, "seed": 7000360, "answer": " None", "tokens_in": 340, "tokens_out": 2, "sec": 0.478}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P071", "lang": "roman_urdu", "run": 1, "seed": 7000360, "answer": " pytesseract, pillow", "tokens_in": 393, "tokens_out": 5, "sec": 0.478}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P072", "lang": "roman_urdu", "run": 1, "seed": 7000360, "answer": " librosa, matplotlib", "tokens_in": 331, "tokens_out": 5, "sec": 0.478}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P073", "lang": "roman_urdu", "run": 1, "seed": 7000360, "answer": " `none`", "tokens_in": 343, "tokens_out": 4, "sec": 0.478}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P074", "lang": "roman_urdu", "run": 1, "seed": 7000360, "answer": " paramiko", "tokens_in": 342, "tokens_out": 3, "sec": 0.478}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P075", "lang": "roman_urdu", "run": 1, "seed": 7000360, "answer": " `qrcode[pil]`", "tokens_in": 461, "tokens_out": 8, "sec": 0.478}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P076", "lang": "roman_urdu", "run": 1, "seed": 7000360, "answer": " matplotlib, pandas", "tokens_in": 410, "tokens_out": 4, "sec": 0.478}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P077", "lang": "roman_urdu", "run": 1, "seed": 7000360, "answer": " matplotlib, seaborn, plotlyexpress", "tokens_in": 382, "tokens_out": 8, "sec": 0.478}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P078", "lang": "roman_urdu", "run": 1, "seed": 7000360, "answer": " allure-pytest, allure-commandline", "tokens_in": 434, "tokens_out": 9, "sec": 0.478}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P079", "lang": "roman_urdu", "run": 1, "seed": 7000360, "answer": " `geopy`", "tokens_in": 467, "tokens_out": 5, "sec": 0.478}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P080", "lang": "roman_urdu", "run": 1, "seed": 7000360, "answer": " numpy, matplotlib, scikit-learn", "tokens_in": 458, "tokens_out": 9, "sec": 0.478}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P081", "lang": "roman_urdu", "run": 1, "seed": 7000360, "answer": " talib", "tokens_in": 309, "tokens_out": 3, "sec": 0.478}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P082", "lang": "roman_urdu", "run": 1, "seed": 7000360, "answer": " pdfplumber, tabula-py", "tokens_in": 395, "tokens_out": 9, "sec": 0.478}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P083", "lang": "roman_urdu", "run": 1, "seed": 7000360, "answer": " openpyxl", "tokens_in": 352, "tokens_out": 4, "sec": 0.478}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P084", "lang": "roman_urdu", "run": 1, "seed": 7000360, "answer": " requests, BeautifulSoup, selenium, webdriver-manager", "tokens_in": 471, "tokens_out": 9, "sec": 0.478}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P085", "lang": "roman_urdu", "run": 1, "seed": 7000384, "answer": " `scipy`, `numpy`, `matplotlib`", "tokens_in": 409, "tokens_out": 11, "sec": 0.504}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P086", "lang": "roman_urdu", "run": 1, "seed": 7000384, "answer": " moviepy", "tokens_in": 394, "tokens_out": 3, "sec": 0.504}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P087", "lang": "roman_urdu", "run": 1, "seed": 7000384, "answer": " smtplib, email, os", "tokens_in": 463, "tokens_out": 7, "sec": 0.504}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P088", "lang": "roman_urdu", "run": 1, "seed": 7000384, "answer": " tweepy, pandas", "tokens_in": 483, "tokens_out": 5, "sec": 0.504}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P089", "lang": "roman_urdu", "run": 1, "seed": 7000384, "answer": " dateutil, pandas", "tokens_in": 425, "tokens_out": 5, "sec": 0.504}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P090", "lang": "roman_urdu", "run": 1, "seed": 7000384, "answer": " boto3", "tokens_in": 386, "tokens_out": 3, "sec": 0.504}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P091", "lang": "roman_urdu", "run": 1, "seed": 7000384, "answer": " socket, signal", "tokens_in": 428, "tokens_out": 4, "sec": 0.504}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P092", "lang": "roman_urdu", "run": 1, "seed": 7000384, "answer": " jsonpickle", "tokens_in": 302, "tokens_out": 3, "sec": 0.504}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P093", "lang": "roman_urdu", "run": 1, "seed": 7000384, "answer": " xml.etree.ElementTree", "tokens_in": 344, "tokens_out": 6, "sec": 0.504}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P094", "lang": "roman_urdu", "run": 1, "seed": 7000384, "answer": " shapely", "tokens_in": 334, "tokens_out": 4, "sec": 0.504}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P095", "lang": "roman_urdu", "run": 1, "seed": 7000384, "answer": " pyserial", "tokens_in": 380, "tokens_out": 3, "sec": 0.504}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P096", "lang": "roman_urdu", "run": 1, "seed": 7000384, "answer": " None", "tokens_in": 325, "tokens_out": 2, "sec": 0.504}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P097", "lang": "roman_urdu", "run": 1, "seed": 7000384, "answer": " none", "tokens_in": 400, "tokens_out": 2, "sec": 0.504}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P098", "lang": "roman_urdu", "run": 1, "seed": 7000384, "answer": " paramiko", "tokens_in": 415, "tokens_out": 3, "sec": 0.504}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P099", "lang": "roman_urdu", "run": 1, "seed": 7000384, "answer": " qrcode[pil]", "tokens_in": 472, "tokens_out": 6, "sec": 0.504}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P100", "lang": "roman_urdu", "run": 1, "seed": 7000384, "answer": " matplotlib, pandas", "tokens_in": 465, "tokens_out": 4, "sec": 0.504}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P101", "lang": "roman_urdu", "run": 1, "seed": 7000384, "answer": " networkx, matplotlib, pandas", "tokens_in": 389, "tokens_out": 7, "sec": 0.504}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P102", "lang": "roman_urdu", "run": 1, "seed": 7000384, "answer": " numpy, pandas, matplotlib", "tokens_in": 400, "tokens_out": 6, "sec": 0.504}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P103", "lang": "roman_urdu", "run": 1, "seed": 7000384, "answer": " geopy", "tokens_in": 470, "tokens_out": 3, "sec": 0.504}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P104", "lang": "roman_urdu", "run": 1, "seed": 7000384, "answer": " numpy, matplotlib", "tokens_in": 428, "tokens_out": 4, "sec": 0.504}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P105", "lang": "roman_urdu", "run": 1, "seed": 7000384, "answer": " `librosa`", "tokens_in": 460, "tokens_out": 6, "sec": 0.504}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P106", "lang": "roman_urdu", "run": 1, "seed": 7000384, "answer": " `PyPDF2`", "tokens_in": 464, "tokens_out": 6, "sec": 0.504}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P107", "lang": "roman_urdu", "run": 1, "seed": 7000384, "answer": " numpy, pandas", "tokens_in": 462, "tokens_out": 4, "sec": 0.504}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P108", "lang": "roman_urdu", "run": 1, "seed": 7000384, "answer": " matplotlib, numpy\n\nNone", "tokens_in": 427, "tokens_out": 6, "sec": 0.504}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P109", "lang": "roman_urdu", "run": 1, "seed": 7000408, "answer": " soundfile", "tokens_in": 395, "tokens_out": 3, "sec": 0.941}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P110", "lang": "roman_urdu", "run": 1, "seed": 7000408, "answer": " opencv-python", "tokens_in": 361, "tokens_out": 4, "sec": 0.941}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P111", "lang": "roman_urdu", "run": 1, "seed": 7000408, "answer": " smtplib, email", "tokens_in": 460, "tokens_out": 5, "sec": 0.941}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P112", "lang": "roman_urdu", "run": 1, "seed": 7000408, "answer": " numpy, pandas, scikit-learn", "tokens_in": 464, "tokens_out": 9, "sec": 0.941}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P113", "lang": "roman_urdu", "run": 1, "seed": 7000408, "answer": " requests, numpy, pandas\n\n```python\nimport requests\nimport numpy as np\nimport pandas as pd\n\nurl = \"https://www.example.com\"\nresponse = requests.get(url)\nprint(response.text)\n\ndata = np.array([1, 2, 3, 4, 5])\nprint(data)\n\ndf = pd.DataFrame({'A': [1, 2, 3], 'B': [4, 5, 6]})\nprint(df)\n```", "tokens_in": 240, "tokens_out": 96, "sec": 0.941}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P114", "lang": "roman_urdu", "run": 1, "seed": 7000408, "answer": " pymongo", "tokens_in": 263, "tokens_out": 2, "sec": 0.941}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P115", "lang": "roman_urdu", "run": 1, "seed": 7000408, "answer": " None", "tokens_in": 403, "tokens_out": 2, "sec": 0.941}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P116", "lang": "roman_urdu", "run": 1, "seed": 7000408, "answer": " ansible-core, none", "tokens_in": 413, "tokens_out": 5, "sec": 0.941}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P117", "lang": "roman_urdu", "run": 1, "seed": 7000408, "answer": " dateutil", "tokens_in": 327, "tokens_out": 3, "sec": 0.941}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P118", "lang": "roman_urdu", "run": 1, "seed": 7000408, "answer": " `json`", "tokens_in": 289, "tokens_out": 4, "sec": 0.941}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P119", "lang": "roman_urdu", "run": 1, "seed": 7000408, "answer": " folium, geopandas, matplotlib", "tokens_in": 404, "tokens_out": 9, "sec": 0.941}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P120", "lang": "roman_urdu", "run": 1, "seed": 7000408, "answer": " bleak, pybluez", "tokens_in": 460, "tokens_out": 6, "sec": 0.941}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P121", "lang": "roman_urdu", "run": 1, "seed": 7000408, "answer": " pytesseract, pillow", "tokens_in": 474, "tokens_out": 5, "sec": 0.941}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P122", "lang": "roman_urdu", "run": 1, "seed": 7000408, "answer": " SpeechRecognition", "tokens_in": 415, "tokens_out": 3, "sec": 0.941}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P123", "lang": "roman_urdu", "run": 1, "seed": 7000408, "answer": " flask", "tokens_in": 313, "tokens_out": 2, "sec": 0.941}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P124", "lang": "roman_urdu", "run": 1, "seed": 7000408, "answer": " `qrcode[pil]`", "tokens_in": 475, "tokens_out": 8, "sec": 0.941}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P125", "lang": "roman_urdu", "run": 1, "seed": 7000408, "answer": " numpy, pandas", "tokens_in": 413, "tokens_out": 4, "sec": 0.941}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P126", "lang": "roman_urdu", "run": 1, "seed": 7000408, "answer": " None", "tokens_in": 447, "tokens_out": 2, "sec": 0.941}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P127", "lang": "roman_urdu", "run": 1, "seed": 7000408, "answer": " numpy, matplotlib", "tokens_in": 403, "tokens_out": 4, "sec": 0.941}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P128", "lang": "roman_urdu", "run": 1, "seed": 7000408, "answer": " numpy", "tokens_in": 456, "tokens_out": 2, "sec": 0.941}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P129", "lang": "roman_urdu", "run": 1, "seed": 7000408, "answer": " `openai`, `PyPDF2`", "tokens_in": 471, "tokens_out": 10, "sec": 0.941}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P130", "lang": "roman_urdu", "run": 1, "seed": 7000408, "answer": " openpyxl", "tokens_in": 414, "tokens_out": 4, "sec": 0.941}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P131", "lang": "roman_urdu", "run": 1, "seed": 7000408, "answer": " requests, beautifulsoup4", "tokens_in": 445, "tokens_out": 6, "sec": 0.941}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P132", "lang": "roman_urdu", "run": 1, "seed": 7000408, "answer": " numpy, pandas, matplotlib", "tokens_in": 246, "tokens_out": 6, "sec": 0.941}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P133", "lang": "roman_urdu", "run": 1, "seed": 7000432, "answer": " numpy, scipy", "tokens_in": 326, "tokens_out": 4, "sec": 0.509}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P134", "lang": "roman_urdu", "run": 1, "seed": 7000432, "answer": " gstreamer1.0-python3, gi.repository.Gst", "tokens_in": 463, "tokens_out": 14, "sec": 0.509}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P135", "lang": "roman_urdu", "run": 1, "seed": 7000432, "answer": " smtplib, email", "tokens_in": 465, "tokens_out": 5, "sec": 0.509}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P136", "lang": "roman_urdu", "run": 1, "seed": 7000432, "answer": " transformers", "tokens_in": 468, "tokens_out": 2, "sec": 0.509}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P137", "lang": "roman_urdu", "run": 1, "seed": 7000432, "answer": " pymongo", "tokens_in": 357, "tokens_out": 2, "sec": 0.509}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P138", "lang": "roman_urdu", "run": 1, "seed": 7000432, "answer": " None", "tokens_in": 363, "tokens_out": 2, "sec": 0.509}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P139", "lang": "roman_urdu", "run": 1, "seed": 7000432, "answer": " None", "tokens_in": 405, "tokens_out": 2, "sec": 0.509}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P140", "lang": "roman_urdu", "run": 1, "seed": 7000432, "answer": " None", "tokens_in": 400, "tokens_out": 2, "sec": 0.509}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P141", "lang": "roman_urdu", "run": 1, "seed": 7000432, "answer": " json, os", "tokens_in": 283, "tokens_out": 4, "sec": 0.509}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P142", "lang": "roman_urdu", "run": 1, "seed": 7000432, "answer": " xmltodict", "tokens_in": 461, "tokens_out": 4, "sec": 0.509}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P143", "lang": "roman_urdu", "run": 1, "seed": 7000432, "answer": " pyserial", "tokens_in": 339, "tokens_out": 3, "sec": 0.509}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P144", "lang": "roman_urdu", "run": 1, "seed": 7000432, "answer": " `pybluez`", "tokens_in": 319, "tokens_out": 6, "sec": 0.509}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P145", "lang": "roman_urdu", "run": 1, "seed": 7000432, "answer": " numpy, matplotlib", "tokens_in": 369, "tokens_out": 4, "sec": 0.509}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P146", "lang": "roman_urdu", "run": 1, "seed": 7000432, "answer": " `google-cloud-speech`", "tokens_in": 434, "tokens_out": 7, "sec": 0.509}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P147", "lang": "roman_urdu", "run": 1, "seed": 7000432, "answer": " `websockets`", "tokens_in": 330, "tokens_out": 5, "sec": 0.509}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P148", "lang": "roman_urdu", "run": 1, "seed": 7000432, "answer": " flask, requests, beautifulsoup4", "tokens_in": 313, "tokens_out": 8, "sec": 0.509}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P149", "lang": "roman_urdu", "run": 1, "seed": 7000432, "answer": " numpy, opencv-python, pyzbar", "tokens_in": 484, "tokens_out": 10, "sec": 0.509}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P150", "lang": "roman_urdu", "run": 1, "seed": 7000432, "answer": " numpy, pandas, matplotlib", "tokens_in": 463, "tokens_out": 6, "sec": 0.509}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P151", "lang": "roman_urdu", "run": 1, "seed": 7000432, "answer": " matplotlib", "tokens_in": 302, "tokens_out": 2, "sec": 0.509}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P152", "lang": "roman_urdu", "run": 1, "seed": 7000432, "answer": " `none`", "tokens_in": 262, "tokens_out": 4, "sec": 0.509}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P153", "lang": "roman_urdu", "run": 1, "seed": 7000432, "answer": " `requests`", "tokens_in": 468, "tokens_out": 4, "sec": 0.509}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P154", "lang": "roman_urdu", "run": 1, "seed": 7000432, "answer": " None", "tokens_in": 347, "tokens_out": 2, "sec": 0.509}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P155", "lang": "roman_urdu", "run": 1, "seed": 7000432, "answer": " numpy, matplotlib", "tokens_in": 474, "tokens_out": 4, "sec": 0.509}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P156", "lang": "roman_urdu", "run": 1, "seed": 7000432, "answer": " PyPDF2", "tokens_in": 383, "tokens_out": 4, "sec": 0.509}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P157", "lang": "roman_urdu", "run": 1, "seed": 7000456, "answer": " openpyxl", "tokens_in": 348, "tokens_out": 4, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P158", "lang": "roman_urdu", "run": 1, "seed": 7000456, "answer": " opencv-python, numpy", "tokens_in": 470, "tokens_out": 6, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P159", "lang": "roman_urdu", "run": 1, "seed": 7000456, "answer": " pydub, numpy", "tokens_in": 418, "tokens_out": 6, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P160", "lang": "roman_urdu", "run": 1, "seed": 7000456, "answer": " numpy, pandas, matplotlib, pytube", "tokens_in": 269, "tokens_out": 9, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P161", "lang": "roman_urdu", "run": 1, "seed": 7000456, "answer": " \nsmtplib, ssl", "tokens_in": 472, "tokens_out": 7, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P162", "lang": "roman_urdu", "run": 1, "seed": 7000456, "answer": " none", "tokens_in": 264, "tokens_out": 2, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P163", "lang": "roman_urdu", "run": 1, "seed": 7000456, "answer": " None", "tokens_in": 288, "tokens_out": 2, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P164", "lang": "roman_urdu", "run": 1, "seed": 7000456, "answer": " `None`", "tokens_in": 370, "tokens_out": 4, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P165", "lang": "roman_urdu", "run": 1, "seed": 7000456, "answer": " pyserial", "tokens_in": 429, "tokens_out": 3, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P166", "lang": "roman_urdu", "run": 1, "seed": 7000456, "answer": " pygame", "tokens_in": 467, "tokens_out": 2, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P167", "lang": "roman_urdu", "run": 1, "seed": 7000456, "answer": " pytesseract, pillow, pdf2image", "tokens_in": 456, "tokens_out": 9, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P168", "lang": "roman_urdu", "run": 1, "seed": 7000456, "answer": " `speechrecognition`, `pyaudio`", "tokens_in": 353, "tokens_out": 10, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P169", "lang": "roman_urdu", "run": 1, "seed": 7000456, "answer": " `websockets`", "tokens_in": 331, "tokens_out": 5, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P170", "lang": "roman_urdu", "run": 1, "seed": 7000456, "answer": " qrcode[pil]", "tokens_in": 363, "tokens_out": 6, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P171", "lang": "roman_urdu", "run": 1, "seed": 7000456, "answer": " matplotlib, numpy", "tokens_in": 422, "tokens_out": 4, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P172", "lang": "roman_urdu", "run": 1, "seed": 7000456, "answer": " matplotlib, numpy, pandas", "tokens_in": 437, "tokens_out": 6, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P173", "lang": "roman_urdu", "run": 1, "seed": 7000456, "answer": " pyzbar, pillow", "tokens_in": 344, "tokens_out": 6, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P174", "lang": "roman_urdu", "run": 1, "seed": 7000456, "answer": " None", "tokens_in": 419, "tokens_out": 2, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P175", "lang": "roman_urdu", "run": 1, "seed": 7000456, "answer": " numpy, scipy", "tokens_in": 378, "tokens_out": 4, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P176", "lang": "roman_urdu", "run": 1, "seed": 7000456, "answer": " none", "tokens_in": 357, "tokens_out": 2, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P177", "lang": "roman_urdu", "run": 1, "seed": 7000456, "answer": " pandas, openpyxl", "tokens_in": 471, "tokens_out": 6, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P178", "lang": "roman_urdu", "run": 1, "seed": 7000456, "answer": " requests, beautifulsoup4", "tokens_in": 467, "tokens_out": 6, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P179", "lang": "roman_urdu", "run": 1, "seed": 7000456, "answer": " `pydub`", "tokens_in": 365, "tokens_out": 6, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P180", "lang": "roman_urdu", "run": 1, "seed": 7000456, "answer": " youtube-dl", "tokens_in": 318, "tokens_out": 4, "sec": 0.488}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P181", "lang": "roman_urdu", "run": 1, "seed": 7000480, "answer": " pywin32", "tokens_in": 411, "tokens_out": 5, "sec": 0.49}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P182", "lang": "roman_urdu", "run": 1, "seed": 7000480, "answer": " transformers", "tokens_in": 470, "tokens_out": 2, "sec": 0.49}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P183", "lang": "roman_urdu", "run": 1, "seed": 7000480, "answer": " pandas, numpy, matplotlib", "tokens_in": 361, "tokens_out": 6, "sec": 0.49}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P184", "lang": "roman_urdu", "run": 1, "seed": 7000480, "answer": " none", "tokens_in": 422, "tokens_out": 2, "sec": 0.49}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P185", "lang": "roman_urdu", "run": 1, "seed": 7000480, "answer": " json, base64, hashlib", "tokens_in": 457, "tokens_out": 8, "sec": 0.49}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P186", "lang": "roman_urdu", "run": 1, "seed": 7000480, "answer": " datetime", "tokens_in": 432, "tokens_out": 2, "sec": 0.49}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P187", "lang": "roman_urdu", "run": 1, "seed": 7000480, "answer": " json", "tokens_in": 244, "tokens_out": 2, "sec": 0.49}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P188", "lang": "roman_urdu", "run": 1, "seed": 7000480, "answer": " xmltodict", "tokens_in": 310, "tokens_out": 4, "sec": 0.49}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P189", "lang": "roman_urdu", "run": 1, "seed": 7000480, "answer": " None", "tokens_in": 314, "tokens_out": 2, "sec": 0.49}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P190", "lang": "roman_urdu", "run": 1, "seed": 7000480, "answer": " bluepy", "tokens_in": 417, "tokens_out": 3, "sec": 0.49}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P191", "lang": "roman_urdu", "run": 1, "seed": 7000480, "answer": " PyPDF2", "tokens_in": 394, "tokens_out": 4, "sec": 0.49}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P192", "lang": "roman_urdu", "run": 1, "seed": 7000480, "answer": " `speech_recognition`, `pyaudio`", "tokens_in": 450, "tokens_out": 10, "sec": 0.49}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P193", "lang": "roman_urdu", "run": 1, "seed": 7000480, "answer": " `websockets`", "tokens_in": 317, "tokens_out": 5, "sec": 0.49}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P194", "lang": "roman_urdu", "run": 1, "seed": 7000480, "answer": " ssh2-python", "tokens_in": 393, "tokens_out": 4, "sec": 0.49}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P195", "lang": "roman_urdu", "run": 1, "seed": 7000480, "answer": " qrcode[pil]", "tokens_in": 411, "tokens_out": 6, "sec": 0.49}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P196", "lang": "roman_urdu", "run": 1, "seed": 7000480, "answer": " numpy, pandas, tensorflow, keras", "tokens_in": 483, "tokens_out": 8, "sec": 0.49}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P197", "lang": "roman_urdu", "run": 1, "seed": 7000480, "answer": " None", "tokens_in": 436, "tokens_out": 2, "sec": 0.49}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P198", "lang": "roman_urdu", "run": 1, "seed": 7000480, "answer": " pandas, xlsxwriter", "tokens_in": 332, "tokens_out": 6, "sec": 0.49}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P199", "lang": "roman_urdu", "run": 1, "seed": 7000480, "answer": " `pyzbar, pillow`", "tokens_in": 288, "tokens_out": 8, "sec": 0.49}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P200", "lang": "roman_urdu", "run": 1, "seed": 7000480, "answer": " numpy, pandas, scikit-learn", "tokens_in": 373, "tokens_out": 9, "sec": 0.49}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P201", "lang": "roman_urdu", "run": 1, "seed": 7000480, "answer": " numpy, pandas, scipy, matplotlib", "tokens_in": 469, "tokens_out": 8, "sec": 0.49}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P202", "lang": "roman_urdu", "run": 1, "seed": 7000480, "answer": " None", "tokens_in": 396, "tokens_out": 2, "sec": 0.49}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P203", "lang": "roman_urdu", "run": 1, "seed": 7000480, "answer": " pandas", "tokens_in": 291, "tokens_out": 2, "sec": 0.49}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P204", "lang": "roman_urdu", "run": 1, "seed": 7000480, "answer": " pandas", "tokens_in": 346, "tokens_out": 2, "sec": 0.49}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P205", "lang": "roman_urdu", "run": 1, "seed": 7000504, "answer": " `pydub`", "tokens_in": 299, "tokens_out": 6, "sec": 0.506}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P206", "lang": "roman_urdu", "run": 1, "seed": 7000504, "answer": " pillow", "tokens_in": 380, "tokens_out": 2, "sec": 0.506}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P207", "lang": "roman_urdu", "run": 1, "seed": 7000504, "answer": " scikit-learn", "tokens_in": 390, "tokens_out": 5, "sec": 0.506}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P208", "lang": "roman_urdu", "run": 1, "seed": 7000504, "answer": " fuzzywuzzy, python-Levenshtein", "tokens_in": 368, "tokens_out": 10, "sec": 0.506}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P209", "lang": "roman_urdu", "run": 1, "seed": 7000504, "answer": " `mysql-connector-python`", "tokens_in": 464, "tokens_out": 7, "sec": 0.506}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P210", "lang": "roman_urdu", "run": 1, "seed": 7000504, "answer": " requests", "tokens_in": 404, "tokens_out": 2, "sec": 0.506}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P211", "lang": "roman_urdu", "run": 1, "seed": 7000504, "answer": " None", "tokens_in": 409, "tokens_out": 2, "sec": 0.506}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P212", "lang": "roman_urdu", "run": 1, "seed": 7000504, "answer": " pandas, numpy", "tokens_in": 423, "tokens_out": 4, "sec": 0.506}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P213", "lang": "roman_urdu", "run": 1, "seed": 7000504, "answer": " json, csv", "tokens_in": 422, "tokens_out": 4, "sec": 0.506}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P214", "lang": "roman_urdu", "run": 1, "seed": 7000504, "answer": " xml.etree.ElementTree", "tokens_in": 431, "tokens_out": 6, "sec": 0.506}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P215", "lang": "roman_urdu", "run": 1, "seed": 7000504, "answer": " pyserial", "tokens_in": 419, "tokens_out": 3, "sec": 0.506}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P216", "lang": "roman_urdu", "run": 1, "seed": 7000504, "answer": " bluepy", "tokens_in": 404, "tokens_out": 3, "sec": 0.506}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P217", "lang": "roman_urdu", "run": 1, "seed": 7000504, "answer": " pandas", "tokens_in": 372, "tokens_out": 2, "sec": 0.506}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P218", "lang": "roman_urdu", "run": 1, "seed": 7000504, "answer": " SpeechRecognition, pydub", "tokens_in": 474, "tokens_out": 7, "sec": 0.506}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P219", "lang": "roman_urdu", "run": 1, "seed": 7000504, "answer": " `websockets`", "tokens_in": 347, "tokens_out": 5, "sec": 0.506}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P220", "lang": "roman_urdu", "run": 1, "seed": 7000504, "answer": " reportlab, qrcode[pil]", "tokens_in": 476, "tokens_out": 9, "sec": 0.506}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P221", "lang": "roman_urdu", "run": 1, "seed": 7000504, "answer": " pandas", "tokens_in": 449, "tokens_out": 2, "sec": 0.506}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P222", "lang": "roman_urdu", "run": 1, "seed": 7000504, "answer": " matplotlib", "tokens_in": 453, "tokens_out": 2, "sec": 0.506}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P223", "lang": "roman_urdu", "run": 1, "seed": 7000504, "answer": " openpyxl, pandas, reportlab", "tokens_in": 465, "tokens_out": 9, "sec": 0.506}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P224", "lang": "roman_urdu", "run": 1, "seed": 7000504, "answer": " geopy, requests", "tokens_in": 472, "tokens_out": 5, "sec": 0.506}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P225", "lang": "roman_urdu", "run": 1, "seed": 7000504, "answer": " numpy, scipy.stats", "tokens_in": 403, "tokens_out": 5, "sec": 0.506}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P226", "lang": "roman_urdu", "run": 1, "seed": 7000504, "answer": " numpy, scipy", "tokens_in": 420, "tokens_out": 4, "sec": 0.506}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P227", "lang": "roman_urdu", "run": 1, "seed": 7000504, "answer": " python-pptx, pdfkit", "tokens_in": 403, "tokens_out": 8, "sec": 0.506}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P228", "lang": "roman_urdu", "run": 1, "seed": 7000504, "answer": " office365, pandas, openpyxl", "tokens_in": 472, "tokens_out": 11, "sec": 0.506}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P229", "lang": "roman_urdu", "run": 1, "seed": 7000528, "answer": " pdfplumber, pandas", "tokens_in": 417, "tokens_out": 6, "sec": 0.515}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P230", "lang": "roman_urdu", "run": 1, "seed": 7000528, "answer": " None", "tokens_in": 341, "tokens_out": 2, "sec": 0.515}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P231", "lang": "roman_urdu", "run": 1, "seed": 7000528, "answer": " `pydub`, `pyaudio`", "tokens_in": 376, "tokens_out": 10, "sec": 0.515}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P232", "lang": "roman_urdu", "run": 1, "seed": 7000528, "answer": " opencv-python", "tokens_in": 364, "tokens_out": 4, "sec": 0.515}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P233", "lang": "roman_urdu", "run": 1, "seed": 7000528, "answer": " `smtplib`, `email.mime.text`, `email.mime.multipart`", "tokens_in": 437, "tokens_out": 16, "sec": 0.515}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P234", "lang": "roman_urdu", "run": 1, "seed": 7000528, "answer": " matplotlib", "tokens_in": 468, "tokens_out": 2, "sec": 0.515}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P235", "lang": "roman_urdu", "run": 1, "seed": 7000528, "answer": " None", "tokens_in": 271, "tokens_out": 2, "sec": 0.515}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P236", "lang": "roman_urdu", "run": 1, "seed": 7000528, "answer": " `ipaddress`", "tokens_in": 374, "tokens_out": 5, "sec": 0.515}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P237", "lang": "roman_urdu", "run": 1, "seed": 7000528, "answer": " `gnupg`, `pyzmail`", "tokens_in": 469, "tokens_out": 11, "sec": 0.515}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P238", "lang": "roman_urdu", "run": 1, "seed": 7000528, "answer": " None", "tokens_in": 325, "tokens_out": 2, "sec": 0.515}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P239", "lang": "roman_urdu", "run": 1, "seed": 7000528, "answer": " json, requests, numpy, pandas", "tokens_in": 359, "tokens_out": 8, "sec": 0.515}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P240", "lang": "roman_urdu", "run": 1, "seed": 7000528, "answer": " lxml", "tokens_in": 460, "tokens_out": 2, "sec": 0.515}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P241", "lang": "roman_urdu", "run": 1, "seed": 7000528, "answer": " `opencv-python`, `numpy`", "tokens_in": 473, "tokens_out": 8, "sec": 0.515}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P242", "lang": "roman_urdu", "run": 1, "seed": 7000528, "answer": " pyserial", "tokens_in": 397, "tokens_out": 3, "sec": 0.515}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P243", "lang": "roman_urdu", "run": 1, "seed": 7000528, "answer": " pybluez", "tokens_in": 458, "tokens_out": 4, "sec": 0.515}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P244", "lang": "roman_urdu", "run": 1, "seed": 7000528, "answer": " pandas, matplotlib, seaborn", "tokens_in": 456, "tokens_out": 6, "sec": 0.515}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P245", "lang": "roman_urdu", "run": 1, "seed": 7000528, "answer": " flask, flask-socketio", "tokens_in": 460, "tokens_out": 7, "sec": 0.515}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P246", "lang": "roman_urdu", "run": 1, "seed": 7000528, "answer": " requests, netifaces", "tokens_in": 461, "tokens_out": 6, "sec": 0.515}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P247", "lang": "roman_urdu", "run": 1, "seed": 7000528, "answer": " csv, qrcode, python-dotenv", "tokens_in": 466, "tokens_out": 9, "sec": 0.515}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P248", "lang": "roman_urdu", "run": 1, "seed": 7000528, "answer": " pandas, numpy", "tokens_in": 249, "tokens_out": 4, "sec": 0.515}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P249", "lang": "roman_urdu", "run": 1, "seed": 7000528, "answer": " \nnetworkx, matplotlib, numpy", "tokens_in": 358, "tokens_out": 8, "sec": 0.515}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P250", "lang": "roman_urdu", "run": 1, "seed": 7000528, "answer": " opencv-python, numpy", "tokens_in": 467, "tokens_out": 6, "sec": 0.515}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P251", "lang": "roman_urdu", "run": 1, "seed": 7000528, "answer": " numpy, pandas, matplotlib", "tokens_in": 236, "tokens_out": 6, "sec": 0.515}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P252", "lang": "roman_urdu", "run": 1, "seed": 7000528, "answer": " `base64`, `io`", "tokens_in": 404, "tokens_out": 9, "sec": 0.515}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P253", "lang": "roman_urdu", "run": 1, "seed": 7000552, "answer": " numpy, scipy", "tokens_in": 384, "tokens_out": 4, "sec": 0.519}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P254", "lang": "roman_urdu", "run": 1, "seed": 7000552, "answer": " cv2, numpy", "tokens_in": 474, "tokens_out": 5, "sec": 0.519}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P255", "lang": "roman_urdu", "run": 1, "seed": 7000552, "answer": " smtplib, imaplib, email", "tokens_in": 479, "tokens_out": 8, "sec": 0.519}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P256", "lang": "roman_urdu", "run": 1, "seed": 7000552, "answer": " None", "tokens_in": 365, "tokens_out": 2, "sec": 0.519}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P257", "lang": "roman_urdu", "run": 1, "seed": 7000552, "answer": " sqlite3", "tokens_in": 376, "tokens_out": 3, "sec": 0.519}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P258", "lang": "roman_urdu", "run": 1, "seed": 7000552, "answer": " socket", "tokens_in": 446, "tokens_out": 2, "sec": 0.519}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P259", "lang": "roman_urdu", "run": 1, "seed": 7000552, "answer": " base64", "tokens_in": 317, "tokens_out": 4, "sec": 0.519}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P260", "lang": "roman_urdu", "run": 1, "seed": 7000552, "answer": " None", "tokens_in": 352, "tokens_out": 2, "sec": 0.519}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P261", "lang": "roman_urdu", "run": 1, "seed": 7000552, "answer": " simplejson", "tokens_in": 387, "tokens_out": 3, "sec": 0.519}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P262", "lang": "roman_urdu", "run": 1, "seed": 7000552, "answer": " `xml.etree.ElementTree`", "tokens_in": 383, "tokens_out": 8, "sec": 0.519}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P263", "lang": "roman_urdu", "run": 1, "seed": 7000552, "answer": " geopandas, shapely, psycopg2-binary", "tokens_in": 400, "tokens_out": 12, "sec": 0.519}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P264", "lang": "roman_urdu", "run": 1, "seed": 7000552, "answer": " None", "tokens_in": 353, "tokens_out": 2, "sec": 0.519}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P265", "lang": "roman_urdu", "run": 1, "seed": 7000552, "answer": " pybluez", "tokens_in": 465, "tokens_out": 4, "sec": 0.519}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P266", "lang": "roman_urdu", "run": 1, "seed": 7000552, "answer": " pandas, openpyxl", "tokens_in": 312, "tokens_out": 6, "sec": 0.519}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P267", "lang": "roman_urdu", "run": 1, "seed": 7000552, "answer": " `speech_recognition`", "tokens_in": 475, "tokens_out": 6, "sec": 0.519}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P268", "lang": "roman_urdu", "run": 1, "seed": 7000552, "answer": " None", "tokens_in": 391, "tokens_out": 2, "sec": 0.519}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P269", "lang": "roman_urdu", "run": 1, "seed": 7000552, "answer": " `qrcode[pil]`, `pyzbar`", "tokens_in": 385, "tokens_out": 13, "sec": 0.519}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P270", "lang": "roman_urdu", "run": 1, "seed": 7000552, "answer": " matplotlib, pandas, numpy, plotly", "tokens_in": 447, "tokens_out": 9, "sec": 0.519}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P271", "lang": "roman_urdu", "run": 1, "seed": 7000552, "answer": " selenium", "tokens_in": 403, "tokens_out": 2, "sec": 0.519}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P272", "lang": "roman_urdu", "run": 1, "seed": 7000552, "answer": " requests, wikipedia-api", "tokens_in": 463, "tokens_out": 5, "sec": 0.519}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P273", "lang": "roman_urdu", "run": 1, "seed": 7000552, "answer": " numpy", "tokens_in": 372, "tokens_out": 2, "sec": 0.519}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P274", "lang": "roman_urdu", "run": 1, "seed": 7000552, "answer": " pdf2image, pytesseract, pillow", "tokens_in": 443, "tokens_out": 9, "sec": 0.519}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P275", "lang": "roman_urdu", "run": 1, "seed": 7000552, "answer": " openpyxl", "tokens_in": 361, "tokens_out": 4, "sec": 0.519}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P276", "lang": "roman_urdu", "run": 1, "seed": 7000552, "answer": " Pillow", "tokens_in": 463, "tokens_out": 2, "sec": 0.519}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P277", "lang": "roman_urdu", "run": 1, "seed": 7000576, "answer": " moviepy, opencv-python", "tokens_in": 410, "tokens_out": 7, "sec": 0.481}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P278", "lang": "roman_urdu", "run": 1, "seed": 7000576, "answer": " tensorboard", "tokens_in": 315, "tokens_out": 3, "sec": 0.481}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P279", "lang": "roman_urdu", "run": 1, "seed": 7000576, "answer": " nltk, wordnet", "tokens_in": 371, "tokens_out": 5, "sec": 0.481}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P280", "lang": "roman_urdu", "run": 1, "seed": 7000576, "answer": " psycopg2-binary", "tokens_in": 459, "tokens_out": 4, "sec": 0.481}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P281", "lang": "roman_urdu", "run": 1, "seed": 7000576, "answer": " cryptography, os, sys", "tokens_in": 388, "tokens_out": 6, "sec": 0.481}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P282", "lang": "roman_urdu", "run": 1, "seed": 7000576, "answer": " None", "tokens_in": 447, "tokens_out": 2, "sec": 0.481}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P283", "lang": "roman_urdu", "run": 1, "seed": 7000576, "answer": " requests", "tokens_in": 296, "tokens_out": 2, "sec": 0.481}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P284", "lang": "roman_urdu", "run": 1, "seed": 7000576, "answer": " pprint", "tokens_in": 274, "tokens_out": 2, "sec": 0.481}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P285", "lang": "roman_urdu", "run": 1, "seed": 7000576, "answer": " numpy, rasterio", "tokens_in": 461, "tokens_out": 5, "sec": 0.481}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P286", "lang": "roman_urdu", "run": 1, "seed": 7000576, "answer": " pyserial", "tokens_in": 399, "tokens_out": 3, "sec": 0.481}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P287", "lang": "roman_urdu", "run": 1, "seed": 7000576, "answer": " numpy, matplotlib", "tokens_in": 469, "tokens_out": 4, "sec": 0.481}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P288", "lang": "roman_urdu", "run": 1, "seed": 7000576, "answer": " openai", "tokens_in": 400, "tokens_out": 3, "sec": 0.481}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P289", "lang": "roman_urdu", "run": 1, "seed": 7000576, "answer": " paramiko", "tokens_in": 363, "tokens_out": 3, "sec": 0.481}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P290", "lang": "roman_urdu", "run": 1, "seed": 7000576, "answer": " `qrcode`", "tokens_in": 469, "tokens_out": 5, "sec": 0.481}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P291", "lang": "roman_urdu", "run": 1, "seed": 7000576, "answer": " numpy, pandas, matplotlib", "tokens_in": 451, "tokens_out": 6, "sec": 0.481}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P292", "lang": "roman_urdu", "run": 1, "seed": 7000576, "answer": " pillow", "tokens_in": 279, "tokens_out": 2, "sec": 0.481}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P293", "lang": "roman_urdu", "run": 1, "seed": 7000576, "answer": " geopy, requests, numpy, pandas", "tokens_in": 340, "tokens_out": 9, "sec": 0.481}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P294", "lang": "roman_urdu", "run": 1, "seed": 7000576, "answer": " scipy.stats", "tokens_in": 293, "tokens_out": 3, "sec": 0.481}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P295", "lang": "roman_urdu", "run": 1, "seed": 7000576, "answer": " ffmpeg-python", "tokens_in": 390, "tokens_out": 3, "sec": 0.481}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P296", "lang": "roman_urdu", "run": 1, "seed": 7000576, "answer": " pytube", "tokens_in": 381, "tokens_out": 3, "sec": 0.481}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P297", "lang": "roman_urdu", "run": 1, "seed": 7000576, "answer": " pydub, numpy", "tokens_in": 403, "tokens_out": 6, "sec": 0.481}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P298", "lang": "roman_urdu", "run": 1, "seed": 7000576, "answer": " `pydub`", "tokens_in": 282, "tokens_out": 6, "sec": 0.481}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P299", "lang": "roman_urdu", "run": 1, "seed": 7000576, "answer": " requests", "tokens_in": 465, "tokens_out": 2, "sec": 0.481}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P300", "lang": "roman_urdu", "run": 1, "seed": 7000576, "answer": " xmltodict", "tokens_in": 299, "tokens_out": 4, "sec": 0.481}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P001", "lang": "urdu", "run": 1, "seed": 7000600, "answer": " pdfkit, None", "tokens_in": 356, "tokens_out": 5, "sec": 0.58}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P002", "lang": "urdu", "run": 1, "seed": 7000600, "answer": " openpyxl", "tokens_in": 397, "tokens_out": 4, "sec": 0.58}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P003", "lang": "urdu", "run": 1, "seed": 7000600, "answer": " numpy, opencv-python, matplotlib", "tokens_in": 525, "tokens_out": 8, "sec": 0.58}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P004", "lang": "urdu", "run": 1, "seed": 7000600, "answer": " numpy, matplotlib, scipy", "tokens_in": 423, "tokens_out": 6, "sec": 0.58}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P005", "lang": "urdu", "run": 1, "seed": 7000600, "answer": " `moviepy`, `imageio`", "tokens_in": 440, "tokens_out": 9, "sec": 0.58}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P006", "lang": "urdu", "run": 1, "seed": 7000600, "answer": " `smtplib`, `email`", "tokens_in": 529, "tokens_out": 9, "sec": 0.58}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P007", "lang": "urdu", "run": 1, "seed": 7000600, "answer": " numpy", "tokens_in": 442, "tokens_out": 2, "sec": 0.58}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P008", "lang": "urdu", "run": 1, "seed": 7000600, "answer": " `scikit-learn`, `nltk`", "tokens_in": 399, "tokens_out": 11, "sec": 0.58}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P009", "lang": "urdu", "run": 1, "seed": 7000600, "answer": " mysql-connector-python", "tokens_in": 518, "tokens_out": 5, "sec": 0.58}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P010", "lang": "urdu", "run": 1, "seed": 7000600, "answer": " socket, requests, urllib, ping3", "tokens_in": 521, "tokens_out": 9, "sec": 0.58}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P011", "lang": "urdu", "run": 1, "seed": 7000600, "answer": " cryptography, none", "tokens_in": 530, "tokens_out": 4, "sec": 0.58}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P012", "lang": "urdu", "run": 1, "seed": 7000600, "answer": " datetime, none", "tokens_in": 325, "tokens_out": 4, "sec": 0.58}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P013", "lang": "urdu", "run": 1, "seed": 7000600, "answer": " json, pprint", "tokens_in": 433, "tokens_out": 4, "sec": 0.58}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P014", "lang": "urdu", "run": 1, "seed": 7000600, "answer": " lxml", "tokens_in": 413, "tokens_out": 2, "sec": 0.58}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P015", "lang": "urdu", "run": 1, "seed": 7000600, "answer": " shapely, geopandas", "tokens_in": 537, "tokens_out": 8, "sec": 0.58}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P016", "lang": "urdu", "run": 1, "seed": 7000600, "answer": " pyserial, pynput, time", "tokens_in": 544, "tokens_out": 9, "sec": 0.58}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P017", "lang": "urdu", "run": 1, "seed": 7000600, "answer": " bleak, asyncio", "tokens_in": 545, "tokens_out": 4, "sec": 0.58}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P018", "lang": "urdu", "run": 1, "seed": 7000600, "answer": " pytesseract, pillow", "tokens_in": 490, "tokens_out": 5, "sec": 0.58}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P019", "lang": "urdu", "run": 1, "seed": 7000600, "answer": " `speech_recognition`", "tokens_in": 526, "tokens_out": 6, "sec": 0.58}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P020", "lang": "urdu", "run": 1, "seed": 7000600, "answer": " websocket-client, none", "tokens_in": 534, "tokens_out": 5, "sec": 0.58}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P021", "lang": "urdu", "run": 1, "seed": 7000600, "answer": " paramiko, scp none", "tokens_in": 523, "tokens_out": 6, "sec": 0.58}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P022", "lang": "urdu", "run": 1, "seed": 7000600, "answer": " `pyzbar`, `Pillow`", "tokens_in": 382, "tokens_out": 10, "sec": 0.58}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P023", "lang": "urdu", "run": 1, "seed": 7000600, "answer": " matplotlib, pandas", "tokens_in": 450, "tokens_out": 4, "sec": 0.58}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P024", "lang": "urdu", "run": 1, "seed": 7000600, "answer": " matplotlib, numpy", "tokens_in": 425, "tokens_out": 4, "sec": 0.58}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P025", "lang": "urdu", "run": 1, "seed": 7000624, "answer": " requests, requests_html, beautifulsoup4, selenium", "tokens_in": 473, "tokens_out": 11, "sec": 0.566}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P026", "lang": "urdu", "run": 1, "seed": 7000624, "answer": " pyzbar, Pillow", "tokens_in": 399, "tokens_out": 6, "sec": 0.566}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P027", "lang": "urdu", "run": 1, "seed": 7000624, "answer": " `numpy`, `pandas`", "tokens_in": 450, "tokens_out": 8, "sec": 0.566}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P028", "lang": "urdu", "run": 1, "seed": 7000624, "answer": " scipy.stats", "tokens_in": 354, "tokens_out": 3, "sec": 0.566}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P029", "lang": "urdu", "run": 1, "seed": 7000624, "answer": " numpy, scipy, matplotlib", "tokens_in": 504, "tokens_out": 6, "sec": 0.566}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P030", "lang": "urdu", "run": 1, "seed": 7000624, "answer": " PyMuPDF, pdfminer.six", "tokens_in": 530, "tokens_out": 9, "sec": 0.566}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P031", "lang": "urdu", "run": 1, "seed": 7000624, "answer": " openpyxl, pandas", "tokens_in": 344, "tokens_out": 6, "sec": 0.566}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P032", "lang": "urdu", "run": 1, "seed": 7000624, "answer": " requests, Pillow", "tokens_in": 443, "tokens_out": 4, "sec": 0.566}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P033", "lang": "urdu", "run": 1, "seed": 7000624, "answer": " numpy, matplotlib", "tokens_in": 368, "tokens_out": 4, "sec": 0.566}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P034", "lang": "urdu", "run": 1, "seed": 7000624, "answer": " pydub, none", "tokens_in": 416, "tokens_out": 6, "sec": 0.566}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P035", "lang": "urdu", "run": 1, "seed": 7000624, "answer": " moviepy, opencv-python, ffmpeg-python", "tokens_in": 423, "tokens_out": 10, "sec": 0.566}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P036", "lang": "urdu", "run": 1, "seed": 7000624, "answer": " `smtplib`", "tokens_in": 523, "tokens_out": 6, "sec": 0.566}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P037", "lang": "urdu", "run": 1, "seed": 7000624, "answer": " pandas, scikit-learn", "tokens_in": 450, "tokens_out": 7, "sec": 0.566}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P038", "lang": "urdu", "run": 1, "seed": 7000624, "answer": " none", "tokens_in": 475, "tokens_out": 2, "sec": 0.566}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P039", "lang": "urdu", "run": 1, "seed": 7000624, "answer": " `pymongo`", "tokens_in": 435, "tokens_out": 6, "sec": 0.566}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P040", "lang": "urdu", "run": 1, "seed": 7000624, "answer": " `ipaddress`", "tokens_in": 437, "tokens_out": 5, "sec": 0.566}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P041", "lang": "urdu", "run": 1, "seed": 7000624, "answer": " python-gnupg", "tokens_in": 428, "tokens_out": 6, "sec": 0.566}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P042", "lang": "urdu", "run": 1, "seed": 7000624, "answer": " datetime, timedelta", "tokens_in": 350, "tokens_out": 4, "sec": 0.566}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P043", "lang": "urdu", "run": 1, "seed": 7000624, "answer": " json", "tokens_in": 328, "tokens_out": 2, "sec": 0.566}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P044", "lang": "urdu", "run": 1, "seed": 7000624, "answer": " lxml, xml.etree.ElementTree", "tokens_in": 496, "tokens_out": 8, "sec": 0.566}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P045", "lang": "urdu", "run": 1, "seed": 7000624, "answer": " None", "tokens_in": 414, "tokens_out": 2, "sec": 0.566}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P046", "lang": "urdu", "run": 1, "seed": 7000624, "answer": " none", "tokens_in": 513, "tokens_out": 2, "sec": 0.566}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P047", "lang": "urdu", "run": 1, "seed": 7000624, "answer": " pytesseract, Pillow, numpy", "tokens_in": 546, "tokens_out": 7, "sec": 0.566}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P048", "lang": "urdu", "run": 1, "seed": 7000624, "answer": " whisper", "tokens_in": 368, "tokens_out": 2, "sec": 0.566}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P049", "lang": "urdu", "run": 1, "seed": 7000648, "answer": " paramiko", "tokens_in": 543, "tokens_out": 3, "sec": 0.578}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P050", "lang": "urdu", "run": 1, "seed": 7000648, "answer": " None", "tokens_in": 481, "tokens_out": 2, "sec": 0.578}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P051", "lang": "urdu", "run": 1, "seed": 7000648, "answer": " pandas", "tokens_in": 485, "tokens_out": 2, "sec": 0.578}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P052", "lang": "urdu", "run": 1, "seed": 7000648, "answer": " None", "tokens_in": 476, "tokens_out": 2, "sec": 0.578}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P053", "lang": "urdu", "run": 1, "seed": 7000648, "answer": " none", "tokens_in": 400, "tokens_out": 2, "sec": 0.578}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P054", "lang": "urdu", "run": 1, "seed": 7000648, "answer": " pyzbar, pillow", "tokens_in": 529, "tokens_out": 6, "sec": 0.578}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P055", "lang": "urdu", "run": 1, "seed": 7000648, "answer": " geopy, requests", "tokens_in": 535, "tokens_out": 5, "sec": 0.578}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P056", "lang": "urdu", "run": 1, "seed": 7000648, "answer": " numpy, scipy.stats", "tokens_in": 539, "tokens_out": 5, "sec": 0.578}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P057", "lang": "urdu", "run": 1, "seed": 7000648, "answer": " scipy.signal", "tokens_in": 506, "tokens_out": 3, "sec": 0.578}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P058", "lang": "urdu", "run": 1, "seed": 7000648, "answer": " PyPDF2, reportlab", "tokens_in": 412, "tokens_out": 7, "sec": 0.578}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P059", "lang": "urdu", "run": 1, "seed": 7000648, "answer": " `pandas`, `openpyxl`", "tokens_in": 410, "tokens_out": 10, "sec": 0.578}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P060", "lang": "urdu", "run": 1, "seed": 7000648, "answer": " none", "tokens_in": 368, "tokens_out": 2, "sec": 0.578}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P061", "lang": "urdu", "run": 1, "seed": 7000648, "answer": " ffmpeg-python, moviepy, opencv-python", "tokens_in": 541, "tokens_out": 10, "sec": 0.578}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P062", "lang": "urdu", "run": 1, "seed": 7000648, "answer": " smtplib, email.mime.text, email.mime.multipart", "tokens_in": 529, "tokens_out": 11, "sec": 0.578}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P063", "lang": "urdu", "run": 1, "seed": 7000648, "answer": " numpy, tensorflow, pillow", "tokens_in": 543, "tokens_out": 6, "sec": 0.578}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P064", "lang": "urdu", "run": 1, "seed": 7000648, "answer": " LanguageTool-python", "tokens_in": 369, "tokens_out": 4, "sec": 0.578}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P065", "lang": "urdu", "run": 1, "seed": 7000648, "answer": " None", "tokens_in": 331, "tokens_out": 2, "sec": 0.578}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P066", "lang": "urdu", "run": 1, "seed": 7000648, "answer": " `cryptography`", "tokens_in": 399, "tokens_out": 5, "sec": 0.578}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P067", "lang": "urdu", "run": 1, "seed": 7000648, "answer": " None", "tokens_in": 366, "tokens_out": 2, "sec": 0.578}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P068", "lang": "urdu", "run": 1, "seed": 7000648, "answer": " json, typing", "tokens_in": 452, "tokens_out": 4, "sec": 0.578}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P069", "lang": "urdu", "run": 1, "seed": 7000648, "answer": " xml.etree.ElementTree (built-in)", "tokens_in": 472, "tokens_out": 10, "sec": 0.578}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P070", "lang": "urdu", "run": 1, "seed": 7000648, "answer": " None", "tokens_in": 359, "tokens_out": 2, "sec": 0.578}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P071", "lang": "urdu", "run": 1, "seed": 7000648, "answer": " pytesseract, opencv-python-headless", "tokens_in": 471, "tokens_out": 9, "sec": 0.578}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P072", "lang": "urdu", "run": 1, "seed": 7000648, "answer": " numpy, scipy, librosa, matplotlib", "tokens_in": 448, "tokens_out": 9, "sec": 0.578}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P073", "lang": "urdu", "run": 1, "seed": 7000672, "answer": " `websockets`, `ssl`", "tokens_in": 427, "tokens_out": 8, "sec": 0.646}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P074", "lang": "urdu", "run": 1, "seed": 7000672, "answer": " paramiko", "tokens_in": 321, "tokens_out": 3, "sec": 0.646}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P075", "lang": "urdu", "run": 1, "seed": 7000672, "answer": " `qrcode[pil]`, `Pillow`", "tokens_in": 450, "tokens_out": 12, "sec": 0.646}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P076", "lang": "urdu", "run": 1, "seed": 7000672, "answer": " matplotlib, pandas", "tokens_in": 497, "tokens_out": 4, "sec": 0.646}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P077", "lang": "urdu", "run": 1, "seed": 7000672, "answer": " matplotlib, seaborn, plotly, bokeh, altair", "tokens_in": 532, "tokens_out": 13, "sec": 0.646}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P078", "lang": "urdu", "run": 1, "seed": 7000672, "answer": " allure-pytest, pytest, selenium", "tokens_in": 525, "tokens_out": 9, "sec": 0.646}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P079", "lang": "urdu", "run": 1, "seed": 7000672, "answer": " geographiclib, numpy", "tokens_in": 540, "tokens_out": 5, "sec": 0.646}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P080", "lang": "urdu", "run": 1, "seed": 7000672, "answer": " `numpy`, `scikit-learn`, `matplotlib`", "tokens_in": 524, "tokens_out": 13, "sec": 0.646}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P081", "lang": "urdu", "run": 1, "seed": 7000672, "answer": " numpy, pandas, matplotlib, scipy", "tokens_in": 530, "tokens_out": 8, "sec": 0.646}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P082", "lang": "urdu", "run": 1, "seed": 7000672, "answer": " pdfplumber, pandas, tabula-py, camelot-py", "tokens_in": 477, "tokens_out": 16, "sec": 0.646}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P083", "lang": "urdu", "run": 1, "seed": 7000672, "answer": " openpyxl", "tokens_in": 476, "tokens_out": 4, "sec": 0.646}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P084", "lang": "urdu", "run": 1, "seed": 7000672, "answer": " requests, beautifulsoup4, selenium, time", "tokens_in": 547, "tokens_out": 10, "sec": 0.646}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P085", "lang": "urdu", "run": 1, "seed": 7000672, "answer": " numpy, scipy, matplotlib, seaborn", "tokens_in": 473, "tokens_out": 8, "sec": 0.646}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P086", "lang": "urdu", "run": 1, "seed": 7000672, "answer": " moviepy, ffmpeg-python", "tokens_in": 373, "tokens_out": 6, "sec": 0.646}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P087", "lang": "urdu", "run": 1, "seed": 7000672, "answer": " smtplib, email.mime.text, email.mime.multipart", "tokens_in": 535, "tokens_out": 11, "sec": 0.646}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P088", "lang": "urdu", "run": 1, "seed": 7000672, "answer": " tweepy, pandas, scikit-learn", "tokens_in": 563, "tokens_out": 10, "sec": 0.646}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P089", "lang": "urdu", "run": 1, "seed": 7000672, "answer": " dateutil, pytz", "tokens_in": 460, "tokens_out": 6, "sec": 0.646}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P090", "lang": "urdu", "run": 1, "seed": 7000672, "answer": " boto3", "tokens_in": 418, "tokens_out": 3, "sec": 0.646}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P091", "lang": "urdu", "run": 1, "seed": 7000672, "answer": " None", "tokens_in": 383, "tokens_out": 2, "sec": 0.646}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P092", "lang": "urdu", "run": 1, "seed": 7000672, "answer": " jsonpickle, simplejson", "tokens_in": 379, "tokens_out": 6, "sec": 0.646}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P093", "lang": "urdu", "run": 1, "seed": 7000672, "answer": " xml.etree.ElementTree", "tokens_in": 487, "tokens_out": 6, "sec": 0.646}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P094", "lang": "urdu", "run": 1, "seed": 7000672, "answer": " shapely, geopandas", "tokens_in": 349, "tokens_out": 8, "sec": 0.646}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P095", "lang": "urdu", "run": 1, "seed": 7000672, "answer": " none", "tokens_in": 408, "tokens_out": 2, "sec": 0.646}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P096", "lang": "urdu", "run": 1, "seed": 7000672, "answer": " none", "tokens_in": 419, "tokens_out": 2, "sec": 0.646}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P097", "lang": "urdu", "run": 1, "seed": 7000696, "answer": " markdown, beautifulsoup4", "tokens_in": 538, "tokens_out": 6, "sec": 0.586}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P098", "lang": "urdu", "run": 1, "seed": 7000696, "answer": " paramiko", "tokens_in": 515, "tokens_out": 3, "sec": 0.586}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P099", "lang": "urdu", "run": 1, "seed": 7000696, "answer": " qrcode[pil]", "tokens_in": 524, "tokens_out": 6, "sec": 0.586}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P100", "lang": "urdu", "run": 1, "seed": 7000696, "answer": " matplotlib, pandas, numpy, seaborn", "tokens_in": 452, "tokens_out": 8, "sec": 0.586}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P101", "lang": "urdu", "run": 1, "seed": 7000696, "answer": " networkx, matplotlib", "tokens_in": 444, "tokens_out": 5, "sec": 0.586}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P102", "lang": "urdu", "run": 1, "seed": 7000696, "answer": " None", "tokens_in": 545, "tokens_out": 2, "sec": 0.586}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P103", "lang": "urdu", "run": 1, "seed": 7000696, "answer": " `geopy`, `pandas`", "tokens_in": 544, "tokens_out": 9, "sec": 0.586}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P104", "lang": "urdu", "run": 1, "seed": 7000696, "answer": " numpy, matplotlib", "tokens_in": 469, "tokens_out": 4, "sec": 0.586}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P105", "lang": "urdu", "run": 1, "seed": 7000696, "answer": " librosa, numpy", "tokens_in": 370, "tokens_out": 5, "sec": 0.586}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P106", "lang": "urdu", "run": 1, "seed": 7000696, "answer": " PyPDF2, None", "tokens_in": 455, "tokens_out": 6, "sec": 0.586}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P107", "lang": "urdu", "run": 1, "seed": 7000696, "answer": " pandas, numpy, openpyxl", "tokens_in": 535, "tokens_out": 8, "sec": 0.586}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P108", "lang": "urdu", "run": 1, "seed": 7000696, "answer": " opencv-python, numpy, matplotlib", "tokens_in": 548, "tokens_out": 8, "sec": 0.586}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P109", "lang": "urdu", "run": 1, "seed": 7000696, "answer": " numpy", "tokens_in": 457, "tokens_out": 2, "sec": 0.586}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P110", "lang": "urdu", "run": 1, "seed": 7000696, "answer": " opencv-python", "tokens_in": 424, "tokens_out": 4, "sec": 0.586}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P111", "lang": "urdu", "run": 1, "seed": 7000696, "answer": " None", "tokens_in": 529, "tokens_out": 2, "sec": 0.586}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P112", "lang": "urdu", "run": 1, "seed": 7000696, "answer": " numpy, pandas, scikit-learn", "tokens_in": 537, "tokens_out": 9, "sec": 0.586}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P113", "lang": "urdu", "run": 1, "seed": 7000696, "answer": " numpy, scipy, matplotlib, pandas, scikit-learn", "tokens_in": 539, "tokens_out": 13, "sec": 0.586}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P114", "lang": "urdu", "run": 1, "seed": 7000696, "answer": " pymongo, json", "tokens_in": 435, "tokens_out": 4, "sec": 0.586}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P115", "lang": "urdu", "run": 1, "seed": 7000696, "answer": " None", "tokens_in": 466, "tokens_out": 2, "sec": 0.586}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P116", "lang": "urdu", "run": 1, "seed": 7000696, "answer": " ansible-vault, cryptography", "tokens_in": 547, "tokens_out": 6, "sec": 0.586}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P117", "lang": "urdu", "run": 1, "seed": 7000696, "answer": " datetime", "tokens_in": 345, "tokens_out": 2, "sec": 0.586}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P118", "lang": "urdu", "run": 1, "seed": 7000696, "answer": " json, none", "tokens_in": 329, "tokens_out": 4, "sec": 0.586}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P119", "lang": "urdu", "run": 1, "seed": 7000696, "answer": " folium, branca", "tokens_in": 379, "tokens_out": 6, "sec": 0.586}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P120", "lang": "urdu", "run": 1, "seed": 7000696, "answer": " pybluez", "tokens_in": 420, "tokens_out": 4, "sec": 0.586}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P121", "lang": "urdu", "run": 1, "seed": 7000720, "answer": " pytesseract, pillow", "tokens_in": 465, "tokens_out": 5, "sec": 0.957}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P122", "lang": "urdu", "run": 1, "seed": 7000720, "answer": " `speechrecognition`", "tokens_in": 476, "tokens_out": 6, "sec": 0.957}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P123", "lang": "urdu", "run": 1, "seed": 7000720, "answer": " subprocess, os, sys, shutil, tempfile, zipfile, tarfile, requests, pandas, numpy, matplotlib, seaborn, scikit-learn, tensorflow, keras, pytorch, flask, django, sqlalchemy, psycopg2, boto3, pillow, beautifulsoup4, nltk, gensim, spacy, transformers, pyarrow, dask, ray, opencv-python, cv2, imutils, pillow-simd", "tokens_in": 450, "tokens_out": 87, "sec": 0.957}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P124", "lang": "urdu", "run": 1, "seed": 7000720, "answer": " \nqrcode[pil], Pillow, none", "tokens_in": 493, "tokens_out": 10, "sec": 0.957}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P125", "lang": "urdu", "run": 1, "seed": 7000720, "answer": " numpy", "tokens_in": 455, "tokens_out": 2, "sec": 0.957}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P126", "lang": "urdu", "run": 1, "seed": 7000720, "answer": " `os`, `glob`", "tokens_in": 346, "tokens_out": 7, "sec": 0.957}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P127", "lang": "urdu", "run": 1, "seed": 7000720, "answer": " numpy, matplotlib", "tokens_in": 530, "tokens_out": 4, "sec": 0.957}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P128", "lang": "urdu", "run": 1, "seed": 7000720, "answer": " none", "tokens_in": 527, "tokens_out": 2, "sec": 0.957}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P129", "lang": "urdu", "run": 1, "seed": 7000720, "answer": " `openai`, `pypdf2`", "tokens_in": 545, "tokens_out": 11, "sec": 0.957}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P130", "lang": "urdu", "run": 1, "seed": 7000720, "answer": " None", "tokens_in": 433, "tokens_out": 2, "sec": 0.957}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P131", "lang": "urdu", "run": 1, "seed": 7000720, "answer": " requests, beautifulsoup4, pandas", "tokens_in": 447, "tokens_out": 8, "sec": 0.957}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P132", "lang": "urdu", "run": 1, "seed": 7000720, "answer": " none", "tokens_in": 427, "tokens_out": 2, "sec": 0.957}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P133", "lang": "urdu", "run": 1, "seed": 7000720, "answer": " `pydub`", "tokens_in": 431, "tokens_out": 6, "sec": 0.957}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P134", "lang": "urdu", "run": 1, "seed": 7000720, "answer": " pygst-1.0, none", "tokens_in": 510, "tokens_out": 9, "sec": 0.957}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P135", "lang": "urdu", "run": 1, "seed": 7000720, "answer": " \n\nnone", "tokens_in": 455, "tokens_out": 3, "sec": 0.957}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P136", "lang": "urdu", "run": 1, "seed": 7000720, "answer": " transformers, numpy, scikit-learn", "tokens_in": 540, "tokens_out": 9, "sec": 0.957}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P137", "lang": "urdu", "run": 1, "seed": 7000720, "answer": " none", "tokens_in": 400, "tokens_out": 2, "sec": 0.957}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P138", "lang": "urdu", "run": 1, "seed": 7000720, "answer": " `none`", "tokens_in": 349, "tokens_out": 4, "sec": 0.957}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P139", "lang": "urdu", "run": 1, "seed": 7000720, "answer": " none", "tokens_in": 470, "tokens_out": 2, "sec": 0.957}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P140", "lang": "urdu", "run": 1, "seed": 7000720, "answer": " datetime, calendar", "tokens_in": 357, "tokens_out": 4, "sec": 0.957}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P141", "lang": "urdu", "run": 1, "seed": 7000720, "answer": " json", "tokens_in": 330, "tokens_out": 2, "sec": 0.957}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P142", "lang": "urdu", "run": 1, "seed": 7000720, "answer": " xmltodict", "tokens_in": 423, "tokens_out": 4, "sec": 0.957}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P143", "lang": "urdu", "run": 1, "seed": 7000720, "answer": " pyserial", "tokens_in": 470, "tokens_out": 3, "sec": 0.957}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P144", "lang": "urdu", "run": 1, "seed": 7000720, "answer": " pybluez", "tokens_in": 444, "tokens_out": 4, "sec": 0.957}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P145", "lang": "urdu", "run": 1, "seed": 7000744, "answer": " numpy, opencv-python", "tokens_in": 546, "tokens_out": 6, "sec": 0.637}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P146", "lang": "urdu", "run": 1, "seed": 7000744, "answer": " google-cloud-speech", "tokens_in": 468, "tokens_out": 5, "sec": 0.637}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P147", "lang": "urdu", "run": 1, "seed": 7000744, "answer": " `websockets`, `asyncio`", "tokens_in": 404, "tokens_out": 9, "sec": 0.637}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P148", "lang": "urdu", "run": 1, "seed": 7000744, "answer": " numpy, pandas, matplotlib, scipy", "tokens_in": 331, "tokens_out": 8, "sec": 0.637}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P149", "lang": "urdu", "run": 1, "seed": 7000744, "answer": " opencv-python-headless, pyzbar", "tokens_in": 566, "tokens_out": 10, "sec": 0.637}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P150", "lang": "urdu", "run": 1, "seed": 7000744, "answer": " numpy, pandas, matplotlib, statsmodels", "tokens_in": 558, "tokens_out": 9, "sec": 0.637}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P151", "lang": "urdu", "run": 1, "seed": 7000744, "answer": " matplotlib, numpy", "tokens_in": 417, "tokens_out": 4, "sec": 0.637}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P152", "lang": "urdu", "run": 1, "seed": 7000744, "answer": " None", "tokens_in": 417, "tokens_out": 2, "sec": 0.637}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P153", "lang": "urdu", "run": 1, "seed": 7000744, "answer": " requests, ipapi, geoip2, maxminddb", "tokens_in": 432, "tokens_out": 13, "sec": 0.637}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P154", "lang": "urdu", "run": 1, "seed": 7000744, "answer": " scipy.stats", "tokens_in": 482, "tokens_out": 3, "sec": 0.637}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P155", "lang": "urdu", "run": 1, "seed": 7000744, "answer": " numpy, scipy, matplotlib", "tokens_in": 545, "tokens_out": 6, "sec": 0.637}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P156", "lang": "urdu", "run": 1, "seed": 7000744, "answer": " `PyPDF2`, `pdfrw`, `pdfplumber`", "tokens_in": 516, "tokens_out": 16, "sec": 0.637}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P157", "lang": "urdu", "run": 1, "seed": 7000744, "answer": " pandas, openpyxl, numpy, scipy, xlsxwriter", "tokens_in": 468, "tokens_out": 14, "sec": 0.637}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P158", "lang": "urdu", "run": 1, "seed": 7000744, "answer": " opencv-python, numpy", "tokens_in": 511, "tokens_out": 6, "sec": 0.637}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P159", "lang": "urdu", "run": 1, "seed": 7000744, "answer": " `none`", "tokens_in": 374, "tokens_out": 4, "sec": 0.637}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P160", "lang": "urdu", "run": 1, "seed": 7000744, "answer": " ffmpeg-python, moviepy", "tokens_in": 481, "tokens_out": 6, "sec": 0.637}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P161", "lang": "urdu", "run": 1, "seed": 7000744, "answer": " `smtplib`, `email`", "tokens_in": 546, "tokens_out": 9, "sec": 0.637}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P162", "lang": "urdu", "run": 1, "seed": 7000744, "answer": " subprocess, re", "tokens_in": 534, "tokens_out": 4, "sec": 0.637}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P163", "lang": "urdu", "run": 1, "seed": 7000744, "answer": " None", "tokens_in": 303, "tokens_out": 2, "sec": 0.637}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P164", "lang": "urdu", "run": 1, "seed": 7000744, "answer": " json", "tokens_in": 470, "tokens_out": 2, "sec": 0.637}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P165", "lang": "urdu", "run": 1, "seed": 7000744, "answer": " pyserial, threading", "tokens_in": 523, "tokens_out": 5, "sec": 0.637}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P166", "lang": "urdu", "run": 1, "seed": 7000744, "answer": " pygame, evdev", "tokens_in": 540, "tokens_out": 5, "sec": 0.637}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P167", "lang": "urdu", "run": 1, "seed": 7000744, "answer": " pdfplumber, pytesseract, Pillow", "tokens_in": 556, "tokens_out": 9, "sec": 0.637}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P168", "lang": "urdu", "run": 1, "seed": 7000744, "answer": " speech_recognition, pyaudio", "tokens_in": 460, "tokens_out": 7, "sec": 0.637}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P169", "lang": "urdu", "run": 1, "seed": 7000768, "answer": " websocket-client", "tokens_in": 332, "tokens_out": 3, "sec": 0.596}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P170", "lang": "urdu", "run": 1, "seed": 7000768, "answer": " `qrcode[pil], pillow`", "tokens_in": 417, "tokens_out": 9, "sec": 0.596}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P171", "lang": "urdu", "run": 1, "seed": 7000768, "answer": " matplotlib, numpy, pandas", "tokens_in": 399, "tokens_out": 6, "sec": 0.596}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P172", "lang": "urdu", "run": 1, "seed": 7000768, "answer": " numpy, matplotlib, seaborn, pandas", "tokens_in": 528, "tokens_out": 8, "sec": 0.596}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P173", "lang": "urdu", "run": 1, "seed": 7000768, "answer": " `pyzbar`, `Pillow`", "tokens_in": 459, "tokens_out": 10, "sec": 0.596}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P174", "lang": "urdu", "run": 1, "seed": 7000768, "answer": " numpy, scipy.stats", "tokens_in": 350, "tokens_out": 5, "sec": 0.596}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P175", "lang": "urdu", "run": 1, "seed": 7000768, "answer": " numpy, scipy", "tokens_in": 453, "tokens_out": 4, "sec": 0.596}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P176", "lang": "urdu", "run": 1, "seed": 7000768, "answer": " reportlab", "tokens_in": 464, "tokens_out": 3, "sec": 0.596}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P177", "lang": "urdu", "run": 1, "seed": 7000768, "answer": " pandas, datetime", "tokens_in": 395, "tokens_out": 4, "sec": 0.596}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P178", "lang": "urdu", "run": 1, "seed": 7000768, "answer": " requests, beautifulsoup4", "tokens_in": 378, "tokens_out": 6, "sec": 0.596}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P179", "lang": "urdu", "run": 1, "seed": 7000768, "answer": " `wave`, `numpy`", "tokens_in": 551, "tokens_out": 7, "sec": 0.596}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P180", "lang": "urdu", "run": 1, "seed": 7000768, "answer": " youtube-dl, none", "tokens_in": 423, "tokens_out": 6, "sec": 0.596}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P181", "lang": "urdu", "run": 1, "seed": 7000768, "answer": " win32com.client", "tokens_in": 374, "tokens_out": 6, "sec": 0.596}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P182", "lang": "urdu", "run": 1, "seed": 7000768, "answer": " transformers, torch", "tokens_in": 542, "tokens_out": 4, "sec": 0.596}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P183", "lang": "urdu", "run": 1, "seed": 7000768, "answer": " pandas, numpy", "tokens_in": 420, "tokens_out": 4, "sec": 0.596}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P184", "lang": "urdu", "run": 1, "seed": 7000768, "answer": " none", "tokens_in": 435, "tokens_out": 2, "sec": 0.596}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P185", "lang": "urdu", "run": 1, "seed": 7000768, "answer": " json, base64, cryptography", "tokens_in": 501, "tokens_out": 8, "sec": 0.596}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P186", "lang": "urdu", "run": 1, "seed": 7000768, "answer": " datetime", "tokens_in": 304, "tokens_out": 2, "sec": 0.596}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P187", "lang": "urdu", "run": 1, "seed": 7000768, "answer": " json", "tokens_in": 357, "tokens_out": 2, "sec": 0.596}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P188", "lang": "urdu", "run": 1, "seed": 7000768, "answer": " xmltodict", "tokens_in": 373, "tokens_out": 4, "sec": 0.596}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P189", "lang": "urdu", "run": 1, "seed": 7000768, "answer": " time", "tokens_in": 352, "tokens_out": 2, "sec": 0.596}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P190", "lang": "urdu", "run": 1, "seed": 7000768, "answer": " `pybluez`", "tokens_in": 520, "tokens_out": 6, "sec": 0.596}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P191", "lang": "urdu", "run": 1, "seed": 7000768, "answer": " none", "tokens_in": 437, "tokens_out": 2, "sec": 0.596}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P192", "lang": "urdu", "run": 1, "seed": 7000768, "answer": " SpeechRecognition, PyAudio", "tokens_in": 489, "tokens_out": 6, "sec": 0.596}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P193", "lang": "urdu", "run": 1, "seed": 7000792, "answer": " websockets, asyncio", "tokens_in": 363, "tokens_out": 5, "sec": 0.6}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P194", "lang": "urdu", "run": 1, "seed": 7000792, "answer": " ssh, paramiko", "tokens_in": 534, "tokens_out": 5, "sec": 0.6}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P195", "lang": "urdu", "run": 1, "seed": 7000792, "answer": " pillow, numpy", "tokens_in": 369, "tokens_out": 4, "sec": 0.6}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P196", "lang": "urdu", "run": 1, "seed": 7000792, "answer": " numpy, pandas, scikit-learn, tensorflow", "tokens_in": 559, "tokens_out": 11, "sec": 0.6}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P197", "lang": "urdu", "run": 1, "seed": 7000792, "answer": " None", "tokens_in": 293, "tokens_out": 2, "sec": 0.6}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P198", "lang": "urdu", "run": 1, "seed": 7000792, "answer": " pandas, openpyxl", "tokens_in": 350, "tokens_out": 6, "sec": 0.6}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P199", "lang": "urdu", "run": 1, "seed": 7000792, "answer": " `pyzbar`, `Pillow`", "tokens_in": 535, "tokens_out": 10, "sec": 0.6}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P200", "lang": "urdu", "run": 1, "seed": 7000792, "answer": " numpy, scikit-learn", "tokens_in": 343, "tokens_out": 7, "sec": 0.6}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P201", "lang": "urdu", "run": 1, "seed": 7000792, "answer": " numpy, pandas, scipy, statsmodels", "tokens_in": 507, "tokens_out": 9, "sec": 0.6}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P202", "lang": "urdu", "run": 1, "seed": 7000792, "answer": " PyPDF2, ReportLab", "tokens_in": 507, "tokens_out": 7, "sec": 0.6}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P203", "lang": "urdu", "run": 1, "seed": 7000792, "answer": " pandas, openpyxl", "tokens_in": 370, "tokens_out": 6, "sec": 0.6}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P204", "lang": "urdu", "run": 1, "seed": 7000792, "answer": " pandas, matplotlib, numpy", "tokens_in": 382, "tokens_out": 6, "sec": 0.6}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P205", "lang": "urdu", "run": 1, "seed": 7000792, "answer": " None", "tokens_in": 276, "tokens_out": 2, "sec": 0.6}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P206", "lang": "urdu", "run": 1, "seed": 7000792, "answer": " Pillow, none", "tokens_in": 447, "tokens_out": 4, "sec": 0.6}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P207", "lang": "urdu", "run": 1, "seed": 7000792, "answer": " `numpy`", "tokens_in": 383, "tokens_out": 4, "sec": 0.6}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P208", "lang": "urdu", "run": 1, "seed": 7000792, "answer": " nltk, sklearn, jellyfish", "tokens_in": 553, "tokens_out": 7, "sec": 0.6}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P209", "lang": "urdu", "run": 1, "seed": 7000792, "answer": " `mysql-connector-python`", "tokens_in": 481, "tokens_out": 7, "sec": 0.6}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P210", "lang": "urdu", "run": 1, "seed": 7000792, "answer": " requests, socket, time", "tokens_in": 540, "tokens_out": 6, "sec": 0.6}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P211", "lang": "urdu", "run": 1, "seed": 7000792, "answer": " `pycryptodome`", "tokens_in": 538, "tokens_out": 7, "sec": 0.6}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P212", "lang": "urdu", "run": 1, "seed": 7000792, "answer": " `datetime`", "tokens_in": 437, "tokens_out": 4, "sec": 0.6}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P213", "lang": "urdu", "run": 1, "seed": 7000792, "answer": " pandas, openpyxl", "tokens_in": 460, "tokens_out": 6, "sec": 0.6}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P214", "lang": "urdu", "run": 1, "seed": 7000792, "answer": " xml.etree.ElementTree", "tokens_in": 549, "tokens_out": 6, "sec": 0.6}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P215", "lang": "urdu", "run": 1, "seed": 7000792, "answer": " pyserial", "tokens_in": 430, "tokens_out": 3, "sec": 0.6}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P216", "lang": "urdu", "run": 1, "seed": 7000792, "answer": " pybluez", "tokens_in": 477, "tokens_out": 4, "sec": 0.6}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P217", "lang": "urdu", "run": 1, "seed": 7000816, "answer": " pytesseract, Pillow", "tokens_in": 356, "tokens_out": 5, "sec": 0.613}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P218", "lang": "urdu", "run": 1, "seed": 7000816, "answer": " SpeechRecognition, pydub, wave, io, numpy, scipy", "tokens_in": 500, "tokens_out": 15, "sec": 0.613}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P219", "lang": "urdu", "run": 1, "seed": 7000816, "answer": " websockets, asyncio", "tokens_in": 497, "tokens_out": 5, "sec": 0.613}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P220", "lang": "urdu", "run": 1, "seed": 7000816, "answer": " reportlab, qrcode", "tokens_in": 555, "tokens_out": 6, "sec": 0.613}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P221", "lang": "urdu", "run": 1, "seed": 7000816, "answer": " datetime, pandas", "tokens_in": 391, "tokens_out": 4, "sec": 0.613}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P222", "lang": "urdu", "run": 1, "seed": 7000816, "answer": " matplotlib, numpy", "tokens_in": 499, "tokens_out": 4, "sec": 0.613}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P223", "lang": "urdu", "run": 1, "seed": 7000816, "answer": " pandas, openpyxl, reportlab", "tokens_in": 538, "tokens_out": 9, "sec": 0.613}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P224", "lang": "urdu", "run": 1, "seed": 7000816, "answer": " geopy, requests", "tokens_in": 549, "tokens_out": 5, "sec": 0.613}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P225", "lang": "urdu", "run": 1, "seed": 7000816, "answer": " numpy, scipy.stats", "tokens_in": 512, "tokens_out": 5, "sec": 0.613}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P226", "lang": "urdu", "run": 1, "seed": 7000816, "answer": " scipy.stats", "tokens_in": 481, "tokens_out": 3, "sec": 0.613}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P227", "lang": "urdu", "run": 1, "seed": 7000816, "answer": " python-pptx, pptx-to-pdf", "tokens_in": 332, "tokens_out": 10, "sec": 0.613}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P228", "lang": "urdu", "run": 1, "seed": 7000816, "answer": " `office365` , `pandas`", "tokens_in": 518, "tokens_out": 12, "sec": 0.613}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P229", "lang": "urdu", "run": 1, "seed": 7000816, "answer": " pdfplumber, camelot-py[cv], None", "tokens_in": 533, "tokens_out": 13, "sec": 0.613}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P230", "lang": "urdu", "run": 1, "seed": 7000816, "answer": " Pillow", "tokens_in": 451, "tokens_out": 2, "sec": 0.613}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P231", "lang": "urdu", "run": 1, "seed": 7000816, "answer": " `pydub`, `ffmpeg`", "tokens_in": 470, "tokens_out": 9, "sec": 0.613}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P232", "lang": "urdu", "run": 1, "seed": 7000816, "answer": " `opencv-python`, `numpy`", "tokens_in": 475, "tokens_out": 8, "sec": 0.613}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P233", "lang": "urdu", "run": 1, "seed": 7000816, "answer": " smtplib, email.mime.text, email.mime.multipart", "tokens_in": 521, "tokens_out": 11, "sec": 0.613}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P234", "lang": "urdu", "run": 1, "seed": 7000816, "answer": " numpy, scipy.stats", "tokens_in": 444, "tokens_out": 5, "sec": 0.613}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P235", "lang": "urdu", "run": 1, "seed": 7000816, "answer": " `transformers`, `torch`", "tokens_in": 533, "tokens_out": 8, "sec": 0.613}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P236", "lang": "urdu", "run": 1, "seed": 7000816, "answer": " ipaddress", "tokens_in": 367, "tokens_out": 3, "sec": 0.613}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P237", "lang": "urdu", "run": 1, "seed": 7000816, "answer": " python-gnupg, smtplib, email, os", "tokens_in": 541, "tokens_out": 13, "sec": 0.613}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P238", "lang": "urdu", "run": 1, "seed": 7000816, "answer": " none", "tokens_in": 379, "tokens_out": 2, "sec": 0.613}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P239", "lang": "urdu", "run": 1, "seed": 7000816, "answer": " json, try-except", "tokens_in": 436, "tokens_out": 6, "sec": 0.613}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P240", "lang": "urdu", "run": 1, "seed": 7000816, "answer": " none", "tokens_in": 351, "tokens_out": 2, "sec": 0.613}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P241", "lang": "urdu", "run": 1, "seed": 7000840, "answer": " None", "tokens_in": 545, "tokens_out": 2, "sec": 0.708}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P242", "lang": "urdu", "run": 1, "seed": 7000840, "answer": " pyserial", "tokens_in": 338, "tokens_out": 3, "sec": 0.708}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P243", "lang": "urdu", "run": 1, "seed": 7000840, "answer": " `pybluez`", "tokens_in": 531, "tokens_out": 6, "sec": 0.708}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P244", "lang": "urdu", "run": 1, "seed": 7000840, "answer": " pdfplumber, pandas, matplotlib", "tokens_in": 451, "tokens_out": 8, "sec": 0.708}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P245", "lang": "urdu", "run": 1, "seed": 7000840, "answer": " Flask, Flask-SocketIO", "tokens_in": 546, "tokens_out": 7, "sec": 0.708}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P246", "lang": "urdu", "run": 1, "seed": 7000840, "answer": " requests, xmltodict", "tokens_in": 533, "tokens_out": 6, "sec": 0.708}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P247", "lang": "urdu", "run": 1, "seed": 7000840, "answer": " pandas, qrcode[pil], python-dotenv", "tokens_in": 540, "tokens_out": 11, "sec": 0.708}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P248", "lang": "urdu", "run": 1, "seed": 7000840, "answer": " pandas, pyedflib", "tokens_in": 434, "tokens_out": 7, "sec": 0.708}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P249", "lang": "urdu", "run": 1, "seed": 7000840, "answer": " networkx, matplotlib", "tokens_in": 400, "tokens_out": 5, "sec": 0.708}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P250", "lang": "urdu", "run": 1, "seed": 7000840, "answer": " zbarlight, Pillow", "tokens_in": 437, "tokens_out": 6, "sec": 0.708}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P251", "lang": "urdu", "run": 1, "seed": 7000840, "answer": " numpy, pandas, matplotlib, scikit-learn, tensorflow, keras, beautifulsoup4, flask, sqlalchemy, psycopg2, Pillow, nltk", "tokens_in": 390, "tokens_out": 30, "sec": 0.708}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P252", "lang": "urdu", "run": 1, "seed": 7000840, "answer": " PyPDF2, base64", "tokens_in": 493, "tokens_out": 8, "sec": 0.708}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P253", "lang": "urdu", "run": 1, "seed": 7000840, "answer": " numpy, scikit-image, matplotlib", "tokens_in": 537, "tokens_out": 8, "sec": 0.708}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P254", "lang": "urdu", "run": 1, "seed": 7000840, "answer": " moviepy, opencv-python", "tokens_in": 551, "tokens_out": 7, "sec": 0.708}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P255", "lang": "urdu", "run": 1, "seed": 7000840, "answer": " None", "tokens_in": 517, "tokens_out": 2, "sec": 0.708}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P256", "lang": "urdu", "run": 1, "seed": 7000840, "answer": " \n\nnone", "tokens_in": 506, "tokens_out": 3, "sec": 0.708}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P257", "lang": "urdu", "run": 1, "seed": 7000840, "answer": " `sqlite3`, `pandas`", "tokens_in": 457, "tokens_out": 9, "sec": 0.708}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P258", "lang": "urdu", "run": 1, "seed": 7000840, "answer": " none", "tokens_in": 547, "tokens_out": 2, "sec": 0.708}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P259", "lang": "urdu", "run": 1, "seed": 7000840, "answer": " None", "tokens_in": 372, "tokens_out": 2, "sec": 0.708}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P260", "lang": "urdu", "run": 1, "seed": 7000840, "answer": " None", "tokens_in": 428, "tokens_out": 2, "sec": 0.708}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P261", "lang": "urdu", "run": 1, "seed": 7000840, "answer": " json, none", "tokens_in": 407, "tokens_out": 4, "sec": 0.708}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P262", "lang": "urdu", "run": 1, "seed": 7000840, "answer": " None", "tokens_in": 342, "tokens_out": 2, "sec": 0.708}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P263", "lang": "urdu", "run": 1, "seed": 7000840, "answer": " `geopandas`, `shapely`", "tokens_in": 423, "tokens_out": 11, "sec": 0.708}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P264", "lang": "urdu", "run": 1, "seed": 7000840, "answer": " None", "tokens_in": 375, "tokens_out": 2, "sec": 0.708}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P265", "lang": "urdu", "run": 1, "seed": 7000864, "answer": " `pybluez`", "tokens_in": 477, "tokens_out": 6, "sec": 0.617}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P266", "lang": "urdu", "run": 1, "seed": 7000864, "answer": " pandas, pillow, openpyxl", "tokens_in": 381, "tokens_out": 8, "sec": 0.617}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P267", "lang": "urdu", "run": 1, "seed": 7000864, "answer": " `SpeechRecognition`, `PyDub`", "tokens_in": 552, "tokens_out": 9, "sec": 0.617}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P268", "lang": "urdu", "run": 1, "seed": 7000864, "answer": " `paramiko`, `sshtunnel`", "tokens_in": 524, "tokens_out": 10, "sec": 0.617}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P269", "lang": "urdu", "run": 1, "seed": 7000864, "answer": " qrcode[pil]", "tokens_in": 479, "tokens_out": 6, "sec": 0.617}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P270", "lang": "urdu", "run": 1, "seed": 7000864, "answer": " networkx, matplotlib, pygraphviz", "tokens_in": 539, "tokens_out": 9, "sec": 0.617}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P271", "lang": "urdu", "run": 1, "seed": 7000864, "answer": " selenium, webdriver-manager", "tokens_in": 493, "tokens_out": 5, "sec": 0.617}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P272", "lang": "urdu", "run": 1, "seed": 7000864, "answer": " requests, wikipedia-api", "tokens_in": 439, "tokens_out": 5, "sec": 0.617}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P273", "lang": "urdu", "run": 1, "seed": 7000864, "answer": " numpy, random", "tokens_in": 335, "tokens_out": 4, "sec": 0.617}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P274", "lang": "urdu", "run": 1, "seed": 7000864, "answer": " pdf2image, pytesseract, pillow", "tokens_in": 544, "tokens_out": 9, "sec": 0.617}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P275", "lang": "urdu", "run": 1, "seed": 7000864, "answer": " openpyxl", "tokens_in": 348, "tokens_out": 4, "sec": 0.617}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P276", "lang": "urdu", "run": 1, "seed": 7000864, "answer": " PIL", "tokens_in": 390, "tokens_out": 2, "sec": 0.617}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P277", "lang": "urdu", "run": 1, "seed": 7000864, "answer": " `moviepy`, `mediainfo`", "tokens_in": 510, "tokens_out": 10, "sec": 0.617}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P278", "lang": "urdu", "run": 1, "seed": 7000864, "answer": " tensorboard", "tokens_in": 406, "tokens_out": 3, "sec": 0.617}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P279", "lang": "urdu", "run": 1, "seed": 7000864, "answer": " nltk, nltk.stem", "tokens_in": 379, "tokens_out": 5, "sec": 0.617}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P280", "lang": "urdu", "run": 1, "seed": 7000864, "answer": " psycopg2-binary, Pillow", "tokens_in": 529, "tokens_out": 6, "sec": 0.617}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P281", "lang": "urdu", "run": 1, "seed": 7000864, "answer": " cryptography", "tokens_in": 453, "tokens_out": 2, "sec": 0.617}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P282", "lang": "urdu", "run": 1, "seed": 7000864, "answer": " None", "tokens_in": 447, "tokens_out": 2, "sec": 0.617}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P283", "lang": "urdu", "run": 1, "seed": 7000864, "answer": " requests, json", "tokens_in": 457, "tokens_out": 4, "sec": 0.617}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P284", "lang": "urdu", "run": 1, "seed": 7000864, "answer": " json, pprint", "tokens_in": 372, "tokens_out": 4, "sec": 0.617}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P285", "lang": "urdu", "run": 1, "seed": 7000864, "answer": " None", "tokens_in": 530, "tokens_out": 2, "sec": 0.617}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P286", "lang": "urdu", "run": 1, "seed": 7000864, "answer": " pyserial", "tokens_in": 413, "tokens_out": 3, "sec": 0.617}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P287", "lang": "urdu", "run": 1, "seed": 7000864, "answer": " numpy, matplotlib, opencv-python", "tokens_in": 542, "tokens_out": 8, "sec": 0.617}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P288", "lang": "urdu", "run": 1, "seed": 7000864, "answer": " `openai`", "tokens_in": 410, "tokens_out": 5, "sec": 0.617}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P289", "lang": "urdu", "run": 1, "seed": 7000888, "answer": " paramiko, none", "tokens_in": 544, "tokens_out": 5, "sec": 0.528}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P290", "lang": "urdu", "run": 1, "seed": 7000888, "answer": " qrcode[pil]", "tokens_in": 457, "tokens_out": 6, "sec": 0.528}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P291", "lang": "urdu", "run": 1, "seed": 7000888, "answer": " numpy, pandas, matplotlib, scipy", "tokens_in": 527, "tokens_out": 8, "sec": 0.528}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P292", "lang": "urdu", "run": 1, "seed": 7000888, "answer": " numpy, Pillow", "tokens_in": 430, "tokens_out": 4, "sec": 0.528}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P293", "lang": "urdu", "run": 1, "seed": 7000888, "answer": " requests", "tokens_in": 520, "tokens_out": 2, "sec": 0.528}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P294", "lang": "urdu", "run": 1, "seed": 7000888, "answer": " scipy.stats", "tokens_in": 528, "tokens_out": 3, "sec": 0.528}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P295", "lang": "urdu", "run": 1, "seed": 7000888, "answer": " moviepy, python-pptx", "tokens_in": 532, "tokens_out": 8, "sec": 0.528}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P296", "lang": "urdu", "run": 1, "seed": 7000888, "answer": " none", "tokens_in": 424, "tokens_out": 2, "sec": 0.528}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P297", "lang": "urdu", "run": 1, "seed": 7000888, "answer": " pydub, numpy", "tokens_in": 502, "tokens_out": 6, "sec": 0.528}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P298", "lang": "urdu", "run": 1, "seed": 7000888, "answer": " soundfile, pydub", "tokens_in": 418, "tokens_out": 7, "sec": 0.528}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P299", "lang": "urdu", "run": 1, "seed": 7000888, "answer": " geopy, requests", "tokens_in": 455, "tokens_out": 5, "sec": 0.528}
+{"model": "Qwen/Qwen2.5-Coder-7B-Instruct", "pid": "P300", "lang": "urdu", "run": 1, "seed": 7000888, "answer": " xmltodict", "tokens_in": 386, "tokens_out": 4, "sec": 0.528}
