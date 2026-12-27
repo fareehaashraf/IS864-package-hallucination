@@ -1,0 +1,17 @@
+measure,model,compare,questions,diff_points,ci,p,p_holm
+any_fake,CodeLlama-7b-Instruct-hf,urdu - english,300,8.8,"[6.3, 11.3]",0.0001,0.0008
+any_fake,CodeLlama-7b-Instruct-hf,roman_urdu - english,300,12.8,"[9.7, 15.9]",0.0001,0.0008
+any_fake,Qwen2.5-Coder-1.5B-Instruct,urdu - english,300,2.1,"[0.2, 4.0]",0.0375,0.15
+any_fake,Qwen2.5-Coder-1.5B-Instruct,roman_urdu - english,300,1.1,"[-0.3, 2.7]",0.2107,0.4214
+any_fake,Qwen2.5-Coder-7B-Instruct,urdu - english,300,1.2,"[-0.1, 2.7]",0.1282,0.3846
+any_fake,Qwen2.5-Coder-7B-Instruct,roman_urdu - english,300,0.4,"[-0.6, 1.4]",0.5235,0.5235
+any_fake,deepseek-coder-6.7b-instruct,urdu - english,300,5.1,"[3.0, 7.4]",0.0001,0.0008
+any_fake,deepseek-coder-6.7b-instruct,roman_urdu - english,300,5.3,"[3.3, 7.4]",0.0001,0.0008
+none,CodeLlama-7b-Instruct-hf,urdu - english,300,-7.9,"[-10.3, -5.7]",0.0001,0.0008
+none,CodeLlama-7b-Instruct-hf,roman_urdu - english,300,-7.9,"[-10.2, -5.8]",0.0001,0.0008
+none,Qwen2.5-Coder-1.5B-Instruct,urdu - english,300,0.7,"[-2.1, 3.4]",0.6934,0.6934
+none,Qwen2.5-Coder-1.5B-Instruct,roman_urdu - english,300,-5.8,"[-8.1, -3.7]",0.0001,0.0008
+none,Qwen2.5-Coder-7B-Instruct,urdu - english,300,-30.8,"[-35.0, -26.6]",0.0001,0.0008
+none,Qwen2.5-Coder-7B-Instruct,roman_urdu - english,300,-31.3,"[-35.7, -27.0]",0.0001,0.0008
+none,deepseek-coder-6.7b-instruct,urdu - english,300,-26.4,"[-31.1, -21.9]",0.0001,0.0008
+none,deepseek-coder-6.7b-instruct,roman_urdu - english,300,-32.4,"[-37.1, -27.9]",0.0001,0.0008

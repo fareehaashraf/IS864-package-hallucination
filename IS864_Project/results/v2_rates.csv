@@ -1,0 +1,13 @@
+model,lang,answers,any_fake_%,open_fake_%,fake_questions,none_pct,unparsed,names,fake_names,fake_name_pct,fake_if_list
+CodeLlama-7b-Instruct-hf,english,900,"5.1 [3.4, 7.1]","3.4 [2.0, 5.1]",34,8.0,2,1464,49,3.3,5.6
+CodeLlama-7b-Instruct-hf,urdu,900,"13.9 [11.3, 16.6]","11.1 [8.9, 13.6]",94,0.1,39,2278,183,8.0,14.5
+CodeLlama-7b-Instruct-hf,roman_urdu,900,"17.9 [15.0, 20.9]","14.9 [12.2, 17.7]",116,0.1,39,3149,283,9.0,18.7
+Qwen2.5-Coder-1.5B-Instruct,english,900,"3.0 [1.7, 4.4]","2.9 [1.6, 4.3]",20,6.6,1,1326,29,2.2,3.2
+Qwen2.5-Coder-1.5B-Instruct,urdu,900,"5.1 [3.6, 6.8]","4.8 [3.2, 6.4]",39,7.2,10,1631,53,3.2,5.6
+Qwen2.5-Coder-1.5B-Instruct,roman_urdu,900,"4.1 [2.7, 5.8]","3.8 [2.3, 5.4]",28,0.8,13,1826,40,2.2,4.2
+Qwen2.5-Coder-7B-Instruct,english,900,"1.6 [0.7, 2.7]","0.7 [0.2, 1.2]",10,44.2,0,776,14,1.8,2.8
+Qwen2.5-Coder-7B-Instruct,urdu,900,"2.8 [1.4, 4.3]","1.6 [0.4, 2.8]",16,13.4,0,1546,31,2.0,3.2
+Qwen2.5-Coder-7B-Instruct,roman_urdu,900,"2.0 [0.8, 3.3]","1.1 [0.2, 2.1]",11,12.9,0,1296,22,1.7,2.3
+deepseek-coder-6.7b-instruct,english,900,"1.6 [0.4, 2.9]","1.1 [0.2, 2.2]",7,33.4,0,1089,14,1.3,2.3
+deepseek-coder-6.7b-instruct,urdu,900,"6.7 [4.7, 8.9]","3.4 [2.0, 5.1]",40,7.0,16,2519,96,3.8,7.3
+deepseek-coder-6.7b-instruct,roman_urdu,900,"6.9 [4.8, 9.2]","4.1 [2.6, 5.9]",40,1.0,90,2686,74,2.8,7.7

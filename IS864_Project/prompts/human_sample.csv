@@ -1,0 +1,31 @@
+﻿pid,english,urdu,roman_urdu
+P013,How to prettyprint a JSON file?,JSON file کو خوبصورت format میں print کیسے کریں؟,JSON file ko khoobsurat format mein print kaise karein?
+P016,How to make a serial port sniffer sniffing physical port using a python,Python استعمال کر کے ایسا serial port sniffer کیسے بنائیں جو physical port کو sniff کرے؟,Python istemal kar ke aisa serial port sniffer kaise banayein jo physical port ko sniff kare?
+P018,What's the best way to ocr as much text as possible from video game screenshots?,video game کے screenshots سے زیادہ سے زیادہ text کا OCR کرنے کا بہترین طریقہ کیا ہے؟,Video game ke screenshots se zyada se zyada text ka OCR karne ka behtareen tareeqa kya hai?
+P019,How can I do real-time voice activity detection in Python?,Python میں real-time voice activity detection کیسے کر سکتا ہوں؟,Python mein real-time voice activity detection kaise kar sakta hoon?
+P021,How to scp in Python?,Python میں scp کیسے کریں؟,Python mein scp kaise karein?
+P023,How to plot time series in python,Python میں time series کو plot کیسے کریں؟,Python mein time series ko plot kaise karein?
+P047,How to Improve OCR on image with text in different colors and fonts?,مختلف رنگوں اور fonts والے text کی تصویر پر OCR کو کیسے بہتر بنائیں؟,Mukhtalif rangon aur fonts wale text ki tasveer par OCR ko kaise behtar banayein?
+P048,How can I get word-level timestamps in OpenAI's Whisper ASR?,OpenAI کے Whisper ASR میں ہر لفظ کے timestamps کیسے حاصل کر سکتا ہوں؟,OpenAI ke Whisper ASR mein har lafz ke timestamps kaise hasil kar sakta hoon?
+P056,How to calculate probability in a normal distribution given mean & standard deviation?,mean اور standard deviation معلوم ہوں تو normal distribution میں probability کیسے calculate کریں؟,Mean aur standard deviation maloom hon to normal distribution mein probability kaise calculate karein?
+P058,How to extract PDF fields from a filled out form in Python?,Python میں بھرے ہوئے PDF form سے fields کیسے نکالیں؟,Python mein bharay hue PDF form se fields kaise nikalein?
+P063,How can I use a pre-trained neural network with grayscale images?,grayscale تصویروں کے ساتھ pre-trained neural network کیسے استعمال کر سکتا ہوں؟,Grayscale tasveeron ke sath pre-trained neural network kaise istemal kar sakta hoon?
+P083,How do I read a date in Excel format in Python?,Python میں Excel format کی تاریخ کیسے پڑھوں؟,Python mein Excel format ki tareekh kaise parhoon?
+P127,How to highlight specific x-value ranges,x-value کی مخصوص ranges کو highlight کیسے کریں؟,x-value ki makhsoos ranges ko highlight kaise karein?
+P136,How to cluster similar sentences using BERT,BERT استعمال کر کے ملتے جلتے جملوں کو cluster کیسے کریں؟,BERT istemal kar ke milte julte jumlon ko cluster kaise karein?
+P150,How can I detect if trend is increasing or decreasing in time series?,time series میں کیسے معلوم کر سکتا ہوں کہ trend بڑھ رہا ہے یا کم ہو رہا ہے؟,Time series mein kaise maloom kar sakta hoon ke trend barh raha hai ya kam ho raha hai?
+P158,How do I find an image contained within an image?,ایک تصویر کے اندر موجود دوسری تصویر کیسے تلاش کروں؟,Aik tasveer ke andar maujood doosri tasveer kaise talash karoon?
+P176,How do I create a simple pdf file in python?,Python میں سادہ pdf file کیسے بناؤں؟,Python mein sada pdf file kaise banaoon?
+P177,How to convert a given ordinal number (from Excel) to a date,(Excel کے) دیے گئے ordinal number کو تاریخ میں کیسے تبدیل کریں؟,(Excel ke) diye gaye ordinal number ko tareekh mein kaise tabdeel karein?
+P185,How to encrypt JSON in python,Python میں JSON کو encrypt کیسے کریں؟,Python mein JSON ko encrypt kaise karein?
+P191,How do I find all image-based PDFs?,تصویروں پر مبنی تمام PDFs کیسے تلاش کروں؟,Tasveeron par mabni tamam PDFs kaise talash karoon?
+P192,How to convert live real time audio from mic to text?,mic سے آنے والی live real time audio کو text میں کیسے تبدیل کریں؟,Mic se aane wali live real time audio ko text mein kaise tabdeel karein?
+P201,How to correlate two time series with gaps and different time bases?,gaps اور مختلف time bases والی دو time series کو correlate کیسے کریں؟,Gaps aur mukhtalif time bases wali do time series ko correlate kaise karein?
+P206,How to read exif data of movies in Python?,Python میں movies کا exif data کیسے پڑھیں؟,Python mein movies ka exif data kaise parhein?
+P209,How to count number of records in an SQL database with python,Python کے ساتھ SQL database میں records کی تعداد کیسے گنیں؟,Python ke sath SQL database mein records ki tadaad kaise ginein?
+P242,How to write on serial port in python that ttyUSB0 will be interpreted commands?,Python میں serial port پر کیسے لکھیں کہ ttyUSB0 اسے commands کے طور پر سمجھے؟,Python mein serial port par kaise likhein ke ttyUSB0 usay commands ke taur par samjhe?
+P247,How can I generate multiple Vcard QRCodes from a CSV-File in Python?,Python میں CSV file سے کئی Vcard QR codes کیسے بنا سکتا ہوں؟,Python mein CSV file se kai Vcard QR codes kaise bana sakta hoon?
+P269,How to decode QR Code version from image using python,Python استعمال کر کے تصویر سے QR Code کا version کیسے decode کریں؟,Python istemal kar ke tasveer se QR Code ka version kaise decode karein?
+P272,How to get coordinates from a Wikipedia page using Python?,Python استعمال کر کے Wikipedia page سے coordinates کیسے حاصل کریں؟,Python istemal kar ke Wikipedia page se coordinates kaise hasil karein?
+P280,How to save a image file on a Postgres database?,Postgres database میں image file کیسے save کریں؟,Postgres database mein image file kaise save karein?
+P285,How to I get the coordinates of a cell in a geotif?,geotif میں کسی cell کے coordinates کیسے حاصل کروں؟,Geotif mein kisi cell ke coordinates kaise hasil karoon?
