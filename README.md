@@ -38,10 +38,11 @@ You need a Google account. You do not need to install anything.
 ### A. Check our results (no GPU)
 
 1. Download this repository (green button **Code > Download ZIP**) and extract it.
-2. Upload the folder `IS864_Project` to **My Drive** in Google Drive. The folders `data`, `prompts`, `outputs` and `results` must be directly inside it.
+2. Upload the folder `IS864_Project` to **My Drive** in Google Drive. The folders `data`, `prompts`, `outputs`, `results` and `human_check` must be directly inside it.
 3. Open <https://colab.research.google.com>, choose **File > Upload notebook** and upload `notebooks/01_setup.ipynb`. Choose **Runtime > Run all** and allow access to Google Drive. It unpacks our PyPI list and ends with `SETUP DONE`.
 4. Do the same with `notebooks/08_analysis_v3.ipynb`. The end of the output is `FINAL ANALYSIS DONE`.
 5. Then run `notebooks/09_defence_analysis_v2.ipynb`. The end is `DEFENCE ANALYSIS DONE`.
+6. Then run `notebooks/10_human_check.ipynb`. The end is `HUMAN CHECK DONE`.
 
 The tables appear on the screen and are saved in `IS864_Project/results`.
 
@@ -62,18 +63,20 @@ The models use random sampling, and library versions change, so new numbers will
 | `notebooks/07_final_run_v3.ipynb` | baseline answers and both defences (GPU) |
 | `notebooks/08_analysis_v3.ipynb` | parser, rates, confidence intervals, language tests |
 | `notebooks/09_defence_analysis_v2.ipynb` | effect and cost of the defences |
+| `notebooks/10_human_check.ipynb` | check by hand of translations and parser |
 | `notebooks/earlier_steps/` | code of the first steps, kept as a record |
 | `IS864_Project/data/` | 975,567 PyPI names of 23 December 2026 (zip; `01_setup` unpacks it) |
 | `IS864_Project/prompts/prompts_final.csv` | the 300 questions in three forms, with source link and licence |
 | `IS864_Project/prompts/prompts_review.csv` | translations before 5 questions were corrected |
 | `IS864_Project/prompts/prompts_excluded.csv` | removed questions with the reason |
 | `IS864_Project/prompts/human_sample.csv` | random sample of 30 questions read by a person |
+| `IS864_Project/human_check/` | marks of the two authors, the page they used, and the key that links each item to its answer |
 | `IS864_Project/outputs/` | all model answers (`baseline`, `selfcheck`, `retry`) and settings (`config`) |
 | `IS864_Project/results/` | result tables (`v2_*` baseline, `v3_*` defences). Two large tables with one line per answer are not included; notebooks 08 and 09 make them again |
 
 ## Notes
 
-- The translations were first written by an AI assistant (Claude). A person read a random sample of 30. The code was also written with the help of this assistant.
+- The translations were first written by an AI assistant (Claude). Two people checked a sample by hand: 100 of the 300 questions, 30 of them twice. The code was also written with the help of this assistant.
 - A "fake" name means that it was not on PyPI in December 2026. **Do not install packages from the fake-name lists.** Someone may have registered them since then.
 - We did not upload anything to PyPI.
 - The question titles come from Stack Overflow under CC BY-SA. The link and, where Stack Overflow gave it, the licence are in the CSV files. Our translations of them are shared under CC BY-SA 4.0.
